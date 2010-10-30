@@ -3,8 +3,11 @@ We're going to start with a small instance in the Rackspace Cloud.  In order to 
 # Platinum Sponsors ($20)
 
 Stuart Watt
+
 Phillip Smith
+
 Mark Jubenville
+
 Olaf Alders
 
 # Gold Sponsors ($10)
