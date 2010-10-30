@@ -8,3 +8,4 @@ Here's a loosely organized list of topics which merit further discussion:
 
 * [[Minutes|minutes-2010-10-28]] from the first proper meeting to discuss this new web service
 * [[Elastic Search||http://www.elasticsearch.com]]
+* [[Sponsors]]
