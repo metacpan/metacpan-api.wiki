@@ -1,1 +1,10 @@
-Welcome to the cpan-api wiki!
+The CPAN is one of the best things about Perl.  http://search.cpan.org goes a long way towards making the CPAN searchable, but it could be so much better.  The code behind this site is not open source, so we're not able to contribute back to it.  Instead of coding a replacement for search.cpan.org, we're proposing a free, open web service which will provide useful data about CPAN distributions, modules and authors.  
+
+Take cpanratings as an example.  There is no simple way (which we know of) to query a web service in order to get a module's rating.  As it stands, you need to download a .csv file, parse it and then extract the data you're looking for.  This would be much easier to use if you could simply query a web service, receive a JSON object and then be on your way.  
+
+Initially this project was proposed as a web service which could be used specifically by iCPAN, an iPhone application which keeps an offline version of most CPAN modules.  Here's [[a brief synopsis|iCPAN]] of what we were thinking.
+
+Here's a loosely organized list of topics which merit further discussion:
+
+* [[Minutes|minutes-2010-10-28]] from the first proper meeting to discuss this new web service
+* [[Elastic Search||http://www.elasticsearch.com]]
