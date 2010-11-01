@@ -28,3 +28,17 @@ Our example is the author of Moose::Role.
   "pauseid": "DROLSKY"
 }
 ```
+
+CPAN Rating:
+
+http://cpanratings.perl.org
+
+CPAN ratings are based on distribution, rather than module.  Our example is Moose:
+
+```js
+{
+  "dist": "Moose",
+  "rating": "4.9",
+  "review_count": 12
+}
+```
