@@ -25,7 +25,8 @@ Our example is the author of Moose::Role.
 {
   "email": "autarch@urth.org",
   "name": "Dave Rolsky ",
-  "pauseid": "DROLSKY"
+  "pauseid": "DROLSKY",
+  "gravatar_url": "http://www.gravatar.com/avatar/ac0051ccbf2115f581f5da62fb56c219"
 }
 ```
 
