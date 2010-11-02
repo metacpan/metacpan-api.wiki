@@ -10,3 +10,4 @@ Here's a loosely organized list of topics which merit further discussion:
 * [[Sponsors]] and expense tracking
 * [[Sample JSON Objects|JSON]] which this service will consume and expose
 * [[Brainstorming]] of ideas of setup
+* [[Installing ElasticSearch]] - How to get your own copy of ElasticSearch up-and-running
