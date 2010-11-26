@@ -18,7 +18,8 @@ Initially this project was proposed as a web service which could be used specifi
 
 Here's a loosely organized list of topics which merit further discussion:
 
-* [[Minutes|minutes-2010-10-28]] from the first proper meeting to discuss this new web service
+* [[Minutes|minutes-2010-10-28]] from the first proper meeting to discuss this new web service 
+* [[Minutes|minutes-2010-11-25]] from the second meeting
 * [[Sponsors]] and expense tracking
 * [[Sample JSON Objects|JSON]] which this service will consume and expose
 * [[Brainstorming]] of ideas of setup
