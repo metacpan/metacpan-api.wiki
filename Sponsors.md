@@ -4,6 +4,8 @@ We're going to start with a small instance in the Rackspace Cloud.  In order to 
 
 David Doyle
 
+Olaf Alders
+
 # Platinum Sponsors ($20)
 
 Stuart Watt
@@ -14,4 +16,5 @@ Mark Jubenville
 
 Mike Stok
 
-Olaf Alders
+
+Total sponsorship: $140
