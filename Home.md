@@ -1,4 +1,4 @@
-# What is the CPAN API?
+# What is MetaCPAN?
 
 The CPAN is one of the best things about Perl.  [[http://search.cpan.org]] goes a long way towards making the CPAN searchable, but it could be so much better.  The code behind [[http://search.cpan.org]] is not open source (that we know of), so we're not able to contribute back to it.  Instead of coding a replacement for search.cpan.org, we're proposing a free, open web service which will provide useful data about CPAN distributions, modules and authors.  
 
@@ -7,6 +7,10 @@ Take [[http://cpanratings.perl.org]] as an example.  There is no simple way (whi
 ## Get to Know the Project
 
 We're just in the very early stages, but if you want to play with it, check out the [[API documentation|api-docs]].  
+
+## Install MetaCPAN
+
+[[Getting Started|getting-started]]
 
 ## Join the Discussion
 
