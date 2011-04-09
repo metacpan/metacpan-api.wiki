@@ -10,7 +10,7 @@ We're just in the very early stages, but if you want to play with it, check out 
 
 ## Install MetaCPAN
 
-[[Getting Started|getting-started]]
+[[Getting Started|Getting-Started:-How-to-Install-MetaCPAN]]
 
 ## Join the Discussion
 
