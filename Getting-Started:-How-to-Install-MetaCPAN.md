@@ -50,7 +50,25 @@ You should note that you can index either your CPAN mirror or a minicpan mirror.
 bin/metacpan release /path/to/cpan/authors/id/A
 ```
 
+## Tag the Latest Releases
+
+```sh
+bin/metacpan latest
+```
+
+## Set Up Custom URL Endpoints
+
+```sh
+bin/metacpan server --port 5001 --cpan /
+```
+
 ## Notes
+
+For a full list of options:
+
+```sh
+bin/metacpan index --help
+```
 
 EV may seem to take forever to install because the test suite hangs, so you may have to install it without first running the test suite:
 
