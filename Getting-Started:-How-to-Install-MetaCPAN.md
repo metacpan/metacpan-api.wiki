@@ -15,7 +15,6 @@ If you haven't installed cpanminus already, see [[http://search.metacpan.org/#/s
 
 ```sh
 cpanm Dist::Zilla::PluginBundle::JQUELIN
-cpanm --force MooseX::Attribute::Deflator
 ```
 
 ## Clone the Git Repositories
@@ -36,7 +35,7 @@ dzil listdeps  | cpanm
 ## Create the ElasticSearch Index
 
 ```sh
-bin/metacpan index --create --mapping
+bin/metacpan mapping
 ```
 ## Begin Indexing Your Modules
 
@@ -47,7 +46,7 @@ bin/metacpan release /path/to/cpan/authors/id/
 You should note that you can index either your CPAN mirror or a minicpan mirror.  You can even index just parts of a mirror:
 
 ```sh
-bin/metacpan release /path/to/cpan/authors/id/A
+bin/metacpan release /path/to/cpan/authors/id/{A,B}
 ```
 
 ## Tag the Latest Releases
@@ -59,7 +58,7 @@ bin/metacpan latest
 ## Set Up Custom URL Endpoints
 
 ```sh
-bin/metacpan server --port 5001 --cpan /
+bin/metacpan server --port 5000 --cpan /path/to/cpan/
 ```
 
 ## Notes
@@ -67,7 +66,7 @@ bin/metacpan server --port 5001 --cpan /
 For a full list of options:
 
 ```sh
-bin/metacpan index --help
+bin/metacpan release --help
 ```
 
 EV may seem to take forever to install because the test suite hangs, so you may have to install it without first running the test suite:
