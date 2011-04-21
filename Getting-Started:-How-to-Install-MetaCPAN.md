@@ -57,8 +57,10 @@ bin/metacpan latest
 
 ## Set Up Custom URL Endpoints
 
+Starts API server on port 5000
+
 ```sh
-bin/metacpan server --port 5000 --cpan /path/to/cpan/
+bin/metacpan server --cpan /path/to/cpan/
 ```
 
 ## Notes
