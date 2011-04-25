@@ -29,6 +29,7 @@ git submodule update
 ## Install Dependencies 
 
 ```sh
+dzil authordeps  | cpanm
 dzil listdeps  | cpanm
 ```
 
