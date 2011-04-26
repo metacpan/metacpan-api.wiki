@@ -1,7 +1,7 @@
 If you want to run MetaCPAN locally (why not?), here are a few tips to get you started:
 
 ## Install ElasticSearch
-You can download ElasticSearch at [[http://www.elasticsearch.org/download/]].  After you unzip it, run the following command: 
+You can download ElasticSearch at [[http://www.elasticsearch.org/download/]].  Make sure you download the latest version (0.16). After you unzip it, run the following command: 
 
 ```sh
 bin/elasticsearch -f
