@@ -8,9 +8,9 @@ Take [[http://cpanratings.perl.org]] as an example.  There is no simple way (whi
 
 We're just in the very early stages, but if you want to play with it, check out the [[API documentation|api-docs]].  
 
-## Install MetaCPAN
+## Installation
 
-[[Getting Started|Getting-Started:-How-to-Install-MetaCPAN]]
+[[How to Install MetaCPAN|Installation]]
 
 ## Join the Discussion
 
