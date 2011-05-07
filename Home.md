@@ -12,9 +12,15 @@ We're just in the very early stages, but if you want to play with it, check out 
 
 [[How to Install MetaCPAN|Installation]]
 
+## Upload author meta data
+
+[[How to Upload Author Meta Data]]
+
 ## Join the Discussion
 
 You can also join us on our mailing list: [[http://groups.google.com/group/cpan-api]]
+
+And on irc: #metacpan on irc.perl.org
 
 ## Getting Started
 
