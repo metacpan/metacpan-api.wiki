@@ -62,3 +62,7 @@ mirrors.
 If you wish to add new fields please contact us. The "extra" field can
 be used to store an arbitrary object. It is being serialized and then
 stored in the backend and is available for full-text search.
+
+If you already provided a `author.json` file to us, you can download the
+transformed file from https://github.com/CPAN-API/cpan-api/tree/3ad5ad8506c18e4bc3caa6c1489db694e600dcb5/conf/authors/id
+and upload it to your PAUSE directory.
