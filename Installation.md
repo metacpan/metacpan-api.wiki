@@ -7,6 +7,13 @@ You can download ElasticSearch at [[http://www.elasticsearch.org/download/]].  M
 bin/elasticsearch -f
 ```
 
+If you get a "Can't start up: not enough memory" error when trying to start ElasticSearch, you likely need to update your JRE.  On Ubuntu:
+
+```sh
+# fixes "not enough memory" errors
+sudo apt-get install openjdk-6-jre
+```
+
 ## Install cpanminus
 
 If you haven't installed cpanminus already, see [[http://search.metacpan.org/#/showpod/App::cpanminus]]
