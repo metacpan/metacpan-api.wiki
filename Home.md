@@ -6,7 +6,7 @@ Take [[http://cpanratings.perl.org]] as an example.  There is no simple way (whi
 
 ## Get to Know the Project
 
-We're just in the very early stages, but if you want to play with it, check out the [[current API documentation|api-docs]] or the [[Beta API documentation|Beta-API-docs]].  
+We're just in the very early stages, but if you want to play with it, check out the [[Beta API documentation|Beta-API-docs]].  
 
 ## Installation
 
