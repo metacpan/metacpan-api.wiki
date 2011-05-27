@@ -2,53 +2,86 @@ You can extend the information that is available for your PAUSE ID by uploading 
 
 ````
 {
-    "blog": [{
-        "feed": "http://blogs.perl.org/users/brian_d_foy/atom.xml",
-        "url": "http://blogs.perl.org/users/brian_d_foy/"
-    }],
-    "city": "Chicago",
-    "country": "US",
-    "donation": [{
-        "id": "brian.d.foy@gmail.com",
-        "name": "paypal"
-    }],
-    "email": ["brian.d.foy@gmail.com", "bdfoy@cpan.org"],
-    "extra": {
-        "some": "Stuff"
-    },
-    "location": {lat: 12.23, lon: 8.324},
-    "name": "Allows utf8 in names",
-    "openid": "someurl",
-    "perlmongers": {
-        "name": "Frankfurt.pm",
-        "url": "http://frankfurt.pm"
-    },
-    "profile": [{
-        "id": "B002MRC39U",
-        "name": "amazon"
-    },
-    {
-        "id": 1337,
-        "name": "stackoverflow"
-    },
-    {
-        "id": 1337,
-        "name": "meta.stackoverflow"
-    },
-    {
-        "id": "brad-gilbert",
-        "name": "careers.stackoverflow"
-    },
-    {
-        "id": "1071",
-        "name": "oreilly"
-    },
-    {
-        "id": "mo",
-        "name": "irc.perl.org"
-    }],
-    "region": "IL",
-    "website": ["http://www.pair.com/comdog", "http://about.me/brian_d_foy"]
+   "openid" : "http://justatheory.com/",
+   "country" : "US",
+   "location": {lat: 12.23, lon: 8.324},
+   "profile" : [
+      { 
+         "id" : "79202",
+         "name" : "stackoverflow"
+      },
+      { 
+         "id" : "theory",
+         "name" : "delicious"
+      },
+      { 
+         "id" : "1059",
+         "name" : "oreilly"
+      },
+      { 
+         "id" : "justatheory",
+         "name" : "slideshare"
+      },
+      { 
+         "id" : "theory",
+         "name" : "github"
+      },
+      { 
+         "id" : "theory",
+         "name" : "linkedin"
+      },
+      { 
+         "id" : "justtheory",
+         "name" : "youtube"
+      },
+      { 
+         "id" : "theory",
+         "name" : "perlmonks"
+      },
+      { 
+         "id" : "david.e.wheeler",
+         "name" : "facebook"
+      },
+      { 
+         "id" : "theory",
+         "name" : "twitter"
+      }
+   ],
+   "website" : [
+      "http://www.justatheory.com/"
+   ],
+   "donation" : [
+      {
+         "name" : "paypal",
+         "id" : "david@justatheory.com"
+      }
+   ],
+   "region" : "OR",
+   "blog" : [
+      { 
+         "feed" : "http://feeds2.feedburner.com/justatheory/atomfull",
+         "url": "http://www.justatheory.com/"
+      },
+      { 
+         "feed" : "http://blog.pgxn.org/rss",
+         "url": "http://blog.pgxn.org/"
+      },
+      { 
+         "feed" : "http://use.perl.org/~Theory/journal/rss",
+         "url": "http://use.perl.org/~theory/journal/"
+      }
+   ],
+   "email" : [
+      "david@justatheory.com",
+      "david@kineticode.com",
+      "david@lunar-theory.com",
+      "david.wheeler@pgexperts.com"
+   ],
+   "city" : "Portland",
+   "perlmongers" : {
+      "name" : "PDX.pm",
+      "url" : "http://pdx.pm.org/"
+   }
 }
 ````
 
