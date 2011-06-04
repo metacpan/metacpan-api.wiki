@@ -2,6 +2,10 @@
 
 The API is currently in beta status and can be found at http://api.beta.metacpan.org. The documentation can be found here: [[Beta-API-docs]].
 
+## How can I pimp my author page?
+
+[[Upload|How to Upload Author Meta Data]] a author.json file to your pause directory. It will be indexed hourly.
+
 ## Why can't i find my module?
 
 We wrote the indexer, that crawl the CPAN from scratch and that wasn't an easy undertaking. From extracting the tarball to parsing each module many things can go wrong. Please file an [[issue|https://github.com/CPAN-API/cpan-api/issues]] and let us know which module you cannot find and we'll do our best to fix it.
