@@ -1,9 +1,11 @@
-You can extend the information that is available for your PAUSE ID by uploading a file `author-1.0.json` to the root directory of your PAUSE ID. The following is an example file which can be used as a template:
+You can extend the information that is available for your PAUSE ID by uploading a file `author-1.0.json` to the root directory of your PAUSE ID. The following is an example file which can be used as a template (don't forget to remove the comments):
 
 ````
 {
    "openid" : "http://justatheory.com/",
-   "country" : "US",
+   "country" : "US", // two letter country code (http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
+   "city" : "Portland",
+   "region" : "OR", // no convention here, common sense applies
    "location": {lat: 12.23, lon: 8.324},
    "profile" : [
       { 
@@ -56,7 +58,6 @@ You can extend the information that is available for your PAUSE ID by uploading 
          "id" : "david@justatheory.com"
       }
    ],
-   "region" : "OR",
    "blog" : [
       { 
          "feed" : "http://feeds2.feedburner.com/justatheory/atomfull",
@@ -77,7 +78,6 @@ You can extend the information that is available for your PAUSE ID by uploading 
       "david@lunar-theory.com",
       "david.wheeler@pgexperts.com"
    ],
-   "city" : "Portland",
    "perlmongers" : {
       "name" : "PDX.pm",
       "url" : "http://pdx.pm.org/"
