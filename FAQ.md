@@ -8,7 +8,7 @@ The API is currently in beta status and can be found at http://api.beta.metacpan
 
 ## My author.json file is not indexed (properly)?
 
-Please open an issue of contact us at #metacpan. We will have a look at it and fix it if possible.
+Please open an issue or contact us at #metacpan. We will have a look at it and fix it if possible.
 
 ## Why can't i find my module?
 
