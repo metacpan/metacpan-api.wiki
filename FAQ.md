@@ -17,3 +17,10 @@ We wrote the indexer, that crawl the CPAN from scratch and that wasn't an easy u
 ## What is happening to search.metacpan.org?
 
 search.metacpan.org is currently using the old api at api.metacpan.org. This API is not updated anymore. Please use beta.metacpan.org and the new api at api.beta.metacpan.org. Ultimately those urls will lose the _beta_.
+
+## Can I automatically redirect links to search.cpan.org to metacpan.org?
+
+If you decide to use MetaCPAN instead of search.cpan.org you can do that by modifying your <code>hosts</code> file. Add the following lines and all links to search.cpan.org (and links to source code) will be redirect to MetaCPAN:
+
+    109.104.113.94 search.cpan.org
+    109.104.113.94 cpansearch.perl.org
