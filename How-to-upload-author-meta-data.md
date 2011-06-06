@@ -9,7 +9,7 @@ You can extend the information that is available for your PAUSE ID by uploading 
    "location": {lat: 12.23, lon: 8.324},
    "profile" : [
       { 
-         "id" : "79202",
+         "id" : "79202", // stackoverflow ids are numerical
          "name" : "stackoverflow"
       },
       { 
