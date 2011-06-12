@@ -26,6 +26,8 @@ You can also join us on our mailing list: [[http://groups.google.com/group/cpan-
 
 And on irc: #metacpan on irc.perl.org
 
+[[Add your ideas here|Ideas]]
+
 ## Getting Started
 
 Initially this project was proposed as a web service which could be used specifically by iCPAN, an iPhone application which keeps an offline version of most CPAN modules.  Here's [[a brief synopsis|iCPAN]] of what we were thinking.
