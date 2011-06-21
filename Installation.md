@@ -18,12 +18,6 @@ sudo apt-get install openjdk-6-jre
 
 If you haven't installed cpanminus already, see [[http://search.metacpan.org/#/showpod/App::cpanminus]]
 
-## Manually Install Some Modules
-
-```sh
-cpanm Dist::Zilla::PluginBundle::JQUELIN
-```
-
 ## Clone the Git Repositories
 
 ```sh
