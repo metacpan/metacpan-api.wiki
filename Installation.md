@@ -57,6 +57,14 @@ bin/metacpan release /path/to/cpan/authors/id/{A,B}
 bin/metacpan latest
 ```
 
+## Index Author Data
+
+```sh
+bin/metacpan author --cpan /path/to/cpan/
+```
+
+Note that minicpan doesn't provide the 00whois.xml file which is used to generate the index; you will have to download it manually (it is in the authors/ directory) in order to index authors.
+
 ## Set Up Custom URL Endpoints
 
 Starts API server on port 5000
