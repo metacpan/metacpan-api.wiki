@@ -63,7 +63,7 @@ bin/metacpan latest
 bin/metacpan author --cpan /path/to/cpan/
 ```
 
-Note that minicpan doesn't provide the 00whois.xml file which is used to generate the index; you will have to download it manually (it is in the authors/ directory) in order to index authors.
+Note that minicpan doesn't provide the 00whois.xml file which is used to generate the index; you will have to download it manually (it is in the authors/ directory) in order to index authors. It also doesn't include author.json files, so that data will also be missing unless you get it from somewhere else.
 
 ## Set Up Custom URL Endpoints
 
