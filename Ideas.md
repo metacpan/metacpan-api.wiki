@@ -20,7 +20,7 @@ Some ways that the search results might be made more relevant:
 Once we have relevant results, we still want to sort them. Obviously, a relevance score can be used in the sorting, but there are lots of other things that could be included:
 
 * CPAN ratings
-* How many modules depend on this one?
+* How many modules depend on this one? (CPANdeps has an XML feed for the distributions that this one depends on, I could easily add one for what distributions depend on it -- DrHyde)
 * Web of Trust (trusted module authors explicitly trust this distro)
 * Kwalitee score
 * Test pass rate
