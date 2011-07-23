@@ -16,7 +16,7 @@ We wrote the indexer, that crawl the CPAN from scratch and that wasn't an easy u
 
 ## What is happening to search.metacpan.org?
 
-search.metacpan.org is currently using the old api at api.metacpan.org. This API is not updated anymore. Please use beta.metacpan.org and the new api at api.beta.metacpan.org. Ultimately those urls will lose the _beta_.
+It's still going, but please use http://metacpan.org/ and the new api at api.metacpan.org instead.
 
 ## Can I automatically redirect links to search.cpan.org to metacpan.org?
 
