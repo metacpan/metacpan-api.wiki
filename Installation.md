@@ -70,7 +70,7 @@ Note that minicpan doesn't provide the 00whois.xml file which is used to generat
 Starts API server on port 5000
 
 ```sh
-bin/metacpan server --cpan /path/to/cpan/
+plackup
 ```
 
 ## Notes
