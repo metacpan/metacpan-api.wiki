@@ -14,6 +14,8 @@ We're just in the very early stages, but if you want to play with it, check out 
 
 ## Upload author meta data
 
+[Screencast by szabgab](http://szabgab.com/blog/2011/07/metacpan-is-awesome.html)
+
 [[How to Upload Author Meta Data]]
 
 ## Roadmap
