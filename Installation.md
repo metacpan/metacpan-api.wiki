@@ -67,6 +67,12 @@ Note that minicpan doesn't provide the 00whois.xml file which is used to generat
 
 ## Set Up Custom URL Endpoints
 
+Create a file `metacpan_server_local.conf` with the full path name to the CPAN:
+
+````
+cpan /PATH/TO/CPAN
+````
+
 Starts API server on port 5000
 
 ```sh
