@@ -16,7 +16,7 @@ sudo apt-get install openjdk-6-jre
 
 ## Install cpanminus
 
-If you haven't installed cpanminus already, see [[http://search.metacpan.org/#/showpod/App::cpanminus]]
+If you haven't installed cpanminus already, see [[https://metacpan.org/module/App::cpanminus]]
 
 ## Clone the Git Repositories
 
@@ -70,15 +70,9 @@ bin/metacpan author --cpan /path/to/cpan/
 
 Note that minicpan doesn't provide the 00whois.xml file which is used to generate the index; you will have to download it manually (it is in the authors/ directory) in order to index authors. It also doesn't include author.json files, so that data will also be missing unless you get it from somewhere else.
 
-## Set Up Custom URL Endpoints
+## Set Up Proxy in Front of ElasticSearch
 
-Create a file `metacpan_server_local.conf` with the full path name to the CPAN:
-
-```
-cpan /PATH/TO/CPAN
-```
-
-Starts API server on port 5000
+Start API server on port 5000
 
 ```sh
 plackup
