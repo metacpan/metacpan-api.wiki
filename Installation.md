@@ -27,6 +27,11 @@ git submodule init
 git submodule update
 ```
 
+Create a new file `metacpan_server_local.conf` having following content:
+```
+cpan /full/path/to/cpan
+```
+
 ## Install Dependencies 
 
 ```sh
