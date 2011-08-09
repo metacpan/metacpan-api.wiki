@@ -34,5 +34,10 @@ holds the temporary OAuth code
 
 The authentication process works as follows:
 
-* The user clicks on "Twitter" as authentication method on metacpan.org
-* She is redirected to api.metacpan.org
+1. The user clicks on "Twitter" as authentication method on metacpan.org
+2. She is redirected to api.metacpan.org. The query string includes `client_id=metacpan.org`
+3. The `client_id` is stored in a temporary cookie on api.metacpan.org
+4. If the user is already logged in on api.metacpan.org and the a twitter account is already connected to his account (i.e. included in the `identity` property), `goto X.`.
+
+
+X. The temporary cookie from (2) is read and the user is redirected to the deposited redirect uri for the `client_id` `metacpan.org`. The query string includes a code (stored in `code`). metacpan.org will then verify that code by doing a server-side request to api.metacpan.org. If the code matches, metacpan.org receives an access_token from the api, which is both stored on metacpan.org in the session cookie and on api.metacpan.org in the `access_token` property, along with the `client_id`.
