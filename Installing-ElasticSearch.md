@@ -5,4 +5,4 @@
 * Download ElasticSearch: wget http://github.com/downloads/elasticsearch/elasticsearch/elasticsearch-$VERSION.zip
 * Unzip ElasticSearch 'sudo unzip elasticsearch-$VERSION.zip' (You'll need zip to unzip it.)
 * Run it: 'sudo  elasticsearch-$VERSION/bin/elasticsearch -f' (foreground) or just  'sudo  elasticsearch-$VERSION/bin/elasticsearch' (background)
-* Read the docs: http://www.elasticsearch.com/docs/elasticsearch/setup/installation/
+* Read the docs: http://www.elasticsearch.org/guide/reference/setup/installation.html
