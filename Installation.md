@@ -54,8 +54,11 @@ The test suite has to pass all tests.
 ## Create the ElasticSearch Index
 
 ```sh
-bin/metacpan mapping
+bin/metacpan mapping --delete
 ```
+
+`--delete` will drop all indices first to clear the index from test data.
+
 ## Begin Indexing Your Modules
 
 ```sh
