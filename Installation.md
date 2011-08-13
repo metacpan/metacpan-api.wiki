@@ -45,6 +45,12 @@ dzil authordeps  | cpanm
 dzil listdeps  | cpanm
 ```
 
+## Run the test suite
+
+    prove -lv t/
+
+The test suite has to pass all tests.
+
 ## Create the ElasticSearch Index
 
 ```sh
