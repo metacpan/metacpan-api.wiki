@@ -84,6 +84,8 @@ Start API server on port 5000
 plackup
 ```
 
+This will start a single-threaded test server. If you need extra performance, use `starman` instead.
+
 ## Notes
 
 For a full list of options:
