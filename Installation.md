@@ -4,6 +4,12 @@ If you want to run MetaCPAN locally (why not?), here are a few tips to get you s
 You can download ElasticSearch at [[http://www.elasticsearch.org/download/]].  Make sure you download the latest version. After you unzip it, run the following command: 
 
 ```sh
+bin/elasticsearch
+```
+
+If you are unable to access [[http://localhost:9200]] (give it a few seconds) you should kill the elasticsearch process and run it in foreground to see the debug output
+
+```sh
 bin/elasticsearch -f
 ```
 
