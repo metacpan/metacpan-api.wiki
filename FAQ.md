@@ -24,3 +24,7 @@ If you decide to use MetaCPAN instead of search.cpan.org you can do that by modi
 
     109.104.113.94 search.cpan.org
     109.104.113.94 cpansearch.perl.org
+
+If you do this, be sure to point cpanm to another mirror, as it defaults to search.cpan.org. Here's how:
+
+    export PERL_CPANM_OPT="--mirror http://www.cpan.no/" # Insert your closest mirror here. 
