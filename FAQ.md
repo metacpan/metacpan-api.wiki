@@ -1,6 +1,7 @@
 ## Where can I find the API?
 
-The API is currently in beta status and can be found at http://api.metacpan.org. The documentation can be found here: [[Beta-API-docs]].
+The API is currently in beta status and can be found [[Beta-API-docs]].
+API requests need to be sent to api.metacpan.org.
 
 ## How can I try the API?
 
