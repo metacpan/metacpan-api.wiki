@@ -2,6 +2,10 @@
 
 The API is currently in beta status and can be found at http://api.metacpan.org. The documentation can be found here: [[Beta-API-docs]].
 
+## How can I try the API?
+
+http://explorer.metacpan.org/ is an easy way to try sending queries to the back-end.
+
 ## How can I pimp my author page?
 
 [[Upload|How to Upload Author Meta Data]] a author.json file to your pause directory. It will be indexed hourly.
