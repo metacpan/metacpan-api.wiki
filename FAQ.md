@@ -8,7 +8,7 @@ http://explorer.metacpan.org/ is an easy way to try sending queries to the back-
 
 ## How can I pimp my author page?
 
-[[Upload|How to Upload Author Meta Data]] a author.json file to your pause directory. It will be indexed hourly.
+Log in to MetaCPAN and you'll be directed to a page where you can edit your author info. Alternatively, you can [[upload|How to Upload Author Meta Data]] a author.json file to your pause directory. It will be indexed hourly.  However, logging directly is the best way to do it. If you'd still like to add an author.json file, you can create it via the MetaCPAN login, download it from the API and then upload the JSON to PAUSE. You can download your JSON at [[http://api.metacpan.org/v0/author/PAUSEID]]
 
 ## My author.json file is not indexed (properly)?
 
@@ -16,11 +16,11 @@ Please open an issue or contact us at #metacpan. We will have a look at it and f
 
 ## Why can't i find my module?
 
-We wrote the indexer, that crawl the CPAN from scratch and that wasn't an easy undertaking. From extracting the tarball to parsing each module many things can go wrong. Please file an [[issue|https://github.com/CPAN-API/cpan-api/issues]] and let us know which module you cannot find and we'll do our best to fix it.
+We wrote the indexer, that crawls the CPAN from scratch and that wasn't an easy undertaking. From extracting the tarball to parsing each module many things can go wrong. Please file an [[issue|https://github.com/CPAN-API/cpan-api/issues]] and let us know which module you cannot find and we'll do our best to fix it.
 
 ## What is happening to search.metacpan.org?
 
-It's still going, but please use http://metacpan.org/ and the new api at api.metacpan.org instead.
+search.metacpan.org is currently not under development and has been moved to [[http://js.metacpan.org]]. Please use http://metacpan.org/ instead. If you're motivated, you can help revive js.metacpan.org here: [[https://github.com/CPAN-API/search-metacpan-org]]
 
 ## Can I automatically redirect links to search.cpan.org to metacpan.org?
 
