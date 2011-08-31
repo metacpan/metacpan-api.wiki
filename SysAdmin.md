@@ -10,6 +10,8 @@ Is there a sysadmin FAQ for elasticsearch web page?
 
 ### What is MySQL used for?
 
+### How to deploy a new version of MetaCPAN-API and MetaCPAN-Web?
+
 
 ## Network/high level issues
 
