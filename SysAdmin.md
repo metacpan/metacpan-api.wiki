@@ -21,6 +21,10 @@ Is there a sysadmin FAQ for elasticsearch web page?
 
 Is there a munin monitor or something?
 
+web
+api
+watcher
+
 ### Where are backups stored
 
 
