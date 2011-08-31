@@ -1,0 +1,25 @@
+# SysAdmin FAQ
+
+## Manual maintenance issues
+
+### How to reindex a missing module?
+
+### How to (re)start ElasticSearch
+
+Is there a sysadmin FAQ for elasticsearch web page?
+
+### What is MySQL used for?
+
+
+## Network/high level issues
+
+### What is the procedure if the server is unreachable?
+
+### Where are system monitoring reports stored?
+
+Is there a munin monitor or something?
+
+### Where are backups stored
+
+
+
