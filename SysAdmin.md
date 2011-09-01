@@ -4,9 +4,19 @@
 
 ### How to reindex a missing module?
 
-### How to (re)start ElasticSearch
+### Restarting services
 
-Is there a sysadmin FAQ for elasticsearch web page?
+The follwing services are set up:
+
+````
+metacpan-web
+metacpan-api
+metacpan-rrr
+metacpan-watcher
+elasticsearch
+````
+
+Each of those services can be restarted by calling `service $name restart` (as superuser). Both `metacpan-web` and `metacpan-api` can also be restarted by the `metacpan` user using the `rc` command, e.g. `rcmetacpan-web restart`.
 
 ### What is MySQL used for?
 
