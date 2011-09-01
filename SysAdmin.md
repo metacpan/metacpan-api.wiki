@@ -32,7 +32,9 @@ Log in as the `metacpan` user (which loads perlbrew automatically), go to the ap
 
 ### Where are system monitoring reports stored?
 
-Is there a munin monitor or something?
+http://munin.metacpan.org/org/metacpan.org/
+
+http://nagios.omega.pqpq.de/
 
 web
 api
