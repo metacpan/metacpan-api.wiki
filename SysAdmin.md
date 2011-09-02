@@ -72,7 +72,7 @@ If you are a metacpan admin, you can contact `support at speedchilli dot com` - 
 
 If out of hours, and it is an emergency that cannot wait, then contact `emer-support` instead (again, metacpan admins only). Be aware that people will be woken up to deal with the emergency, so please remain in contact to respond to questions.
 
-Also, if we need to do anything (eg upgrade, reboot etc) which would set off alarms, please email support to let them know beforehand, and again when finished.
+Also, if we need to do anything (eg upgrade, reboot etc) which would set off alarms, please email support to let them know beforehand, and again when finished. Try to let them know during office hours if you are planning work out of office hours, and send an email 15-20 mins before starting work. Don't expect a response.
 
 ### Where are system monitoring reports stored?
 
