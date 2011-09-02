@@ -32,6 +32,10 @@ Log in as the `metacpan` user (which loads perlbrew automatically), go to the ap
 
 ### Where are system monitoring reports stored?
 
+The ElasticSearch status can be queried from within the box:
+
+    $ curl localhost:9200/cpan/_status?pretty
+
 http://munin.metacpan.org/org/metacpan.org/
 
 http://nagios.omega.pqpq.de/
