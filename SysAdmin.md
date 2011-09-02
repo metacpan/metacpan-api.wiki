@@ -35,7 +35,7 @@ To increase the space available on one of them, change the following example, wh
 ````
 # Grow the LVM volume
 lvextend -L +100M /dev/mapper/metacpan-cpan
-# Extend the filesystem to the fit the LV size
+# Extend the filesystem to the fit the new LV size
 resize2fs /dev/mapper/metacpan-cpan
 ````
 
