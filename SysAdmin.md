@@ -41,6 +41,8 @@ resize2fs /dev/mapper/metacpan-cpan
 
 Currently there's 26.70 GiB unused space left to allocate for either ElasticSearch or CPAN.
 
+Do **NOT** allocate all the unused space to logical volumes. We need some free space to use by LVM snapshots during the backup process. We haven't actually checked how much spare space we need for that, so let's play it safe and say that *at least* 5 GB should be left alone.
+
 ## Network/high level issues
 
 ### What is the procedure if the server is unreachable?
