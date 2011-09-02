@@ -26,6 +26,19 @@ MetaCPAN uses Piwik for web analytics. It stores user logs and aggregated data i
 
 Log in as the `metacpan` user (which loads perlbrew automatically), go to the appropriate folder (~/metacpan.org or ~/api.metacpan.org), pull from github and restart the service (`rcmetacpan-web restart` or `rcmetacpan-api restart`).
 
+### How to increase storage space for ElasticSearch and the CPAN mirror?
+
+The CPAN mirror and the ElasticSearch data are stored in `/srv/cpan` and `/srv/elasticsearch`, respectively. Those are filesystems on top of the LVM LVs `/dev/mapper/metacpan-cpan` and `/dev/mapper/metacpan-elasticsearch`.
+
+To increase the space available on one of them, change the following example, which adds an additional 100 MB for the CPAN mirror. There's no need to unmount anything.
+
+````
+# Grow the LVM volume
+lvextend -L +100M /dev/mapper/metacpan-cpan
+# Extend the filesystem to the fit the LV size
+resize2fs /dev/mapper/metacpan-cpan
+````
+
 ## Network/high level issues
 
 ### What is the procedure if the server is unreachable?
