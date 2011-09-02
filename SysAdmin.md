@@ -39,6 +39,8 @@ lvextend -L +100M /dev/mapper/metacpan-cpan
 resize2fs /dev/mapper/metacpan-cpan
 ````
 
+Currently, there's 26.70 GiB unused space left to allocate for either ElasticSearch or CPAN.
+
 ## Network/high level issues
 
 ### What is the procedure if the server is unreachable?
