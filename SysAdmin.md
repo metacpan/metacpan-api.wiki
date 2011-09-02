@@ -45,6 +45,27 @@ Do **NOT** allocate all the unused space to logical volumes. We need some free s
 
 ## Network/high level issues
 
+### Managing DNS
+
+We are currently sponsored by Dyn with a DynECT Managed DNS Lite account.
+
+URL: https://manage.dynect.net
+
+When delegating your domain names, please use the following nameservers:
+
+ns1.p24.dynect.net
+
+ns2.p24.dynect.net
+
+ns3.p24.dynect.net
+
+ns4.p24.dynect.net
+
+The best place to get started is look at the DynECT Managed DNS Lite User Manual located at:
+https://manage.dynect.net/help
+
+Our contact at Dyn is Chris Gonyea <cgonyea@dyn.com>.  Also, alh in #metacpan works for Dyn and can help with technical issues.
+
 ### What is the procedure if the server is unreachable?
 
 If you are a metacpan admin, you can contact `support at speedchilli dot com` - they will only respond to people who are on their list. 
