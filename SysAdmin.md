@@ -47,6 +47,12 @@ Do **NOT** allocate all the unused space to logical volumes. We need some free s
 
 ### What is the procedure if the server is unreachable?
 
+If you are a metacpan admin, you can contact `support at speedchilli dot com` - they will only respond to people who are on their list. 
+
+If out of hours, and it is an emergency that cannot wait, then contact `emer-support` instead (again, metacpan admins only). Be aware that people will be woken up to deal with the emergency, so please remain in contact to respond to questions.
+
+Also, if we need to do anything (eg upgrade, reboot etc) which would set off alarms, please email support to let them know beforehand, and again when finished.
+
 ### Where are system monitoring reports stored?
 
 The ElasticSearch status can be queried from within the box:
