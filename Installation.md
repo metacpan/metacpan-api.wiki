@@ -41,8 +41,8 @@ cpan /full/path/to/cpan
 ## Install Dependencies 
 
 ```sh
-dzil authordeps  | cpanm
-dzil listdeps  | cpanm
+dzil authordeps --missing | cpanm
+dzil listdeps --missing | cpanm
 ```
 
 ## Run the test suite
