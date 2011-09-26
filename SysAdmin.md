@@ -3,6 +3,10 @@
 ## Manual maintenance issues
 
 ### How to reindex a missing module?
+````
+cd api.metacpan.org
+bin/metacpan release http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-API-0.33.tar.gz --latest
+````
 
 ### Restarting services
 
