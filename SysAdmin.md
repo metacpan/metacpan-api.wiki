@@ -10,7 +10,7 @@ bin/metacpan release http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-
 
 ### Restarting services
 
-The follwing services are set up:
+The following services are set up:
 
 ````
 metacpan-web
