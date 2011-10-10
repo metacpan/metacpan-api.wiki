@@ -1,6 +1,6 @@
 A release and each file of that release have several "state" properties which allow to filter them depending on the use case. This document explains the exact meaning of each state. Each state is a binary property (i.e. is either true or false or null).
 
-** This is a draft and hasn't been implemented yet **
+**This is a draft and hasn't been implemented yet**
 
 ### installable (better name? anyone?)
 
