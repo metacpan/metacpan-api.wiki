@@ -8,7 +8,7 @@ On a release entity this means that the release includes modules that are listed
 
 On a file entity, this means that the file includes an installable module. This property can also be found in the `module` subproperty of the file document.
 
-```json
+```javascript
 {
 "installable":true,
 "path":"lib/Moose.pm",
