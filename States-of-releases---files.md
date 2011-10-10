@@ -31,13 +31,15 @@ True if the release/file is a dev release, false otherwise. Developer releases a
 
 ### latest
 
-This is the most recently uploaded version of this release/file. We differentiate between developer and normal releases. That means that two releases of the same distribution can have the latest bit set to true, if the normal release is followed by a more recent dev release. In any other case, they is only one release with the latest bit set to true.
+This is the most recently uploaded version of this release/file.
+
+Releases/files might be `installable` but not `latest`.
 
 **This property changes over time**
 
 ### cpan
 
-true means, the release / file is available on cpan mirrors. False means, that it is only available from the BackPAN.
+true means, the release / file is available on cpan mirrors. False means, that it is only available from the BackPAN. BackPAN releases are never `installable`.
 
 ### indexed (applies only to files)
 
@@ -46,3 +48,11 @@ Derived from the no_index property of the META file. Generally you will only sea
 ### authorized
 
 The [06perms.txt](http://cpan.metacpan.org/modules/06perms.txt) lists module names and authors, who are allowed to upload a new version of that module. If a release/file contains a module that has been uploaded by an unauthorized author, this bit will bet set to true. False otherwise.
+
+Developer releases have this bit set to `null` because no the state is unknown.
+
+## Search
+
+A good filter for the default MetaCPAN search could be:
+
+    cpan && (installable || developer && latest)
