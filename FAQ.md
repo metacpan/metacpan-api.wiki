@@ -19,6 +19,12 @@ Please open an issue or contact us at #metacpan. We will have a look at it and f
 
 We wrote the indexer that crawls the CPAN from scratch and it wasn't an easy undertaking. From extracting the tarball to parsing each module many things can go wrong. Please file an [[issue|https://github.com/CPAN-API/cpan-api/issues]] and let us know which module you cannot find and we'll do our best to fix it.
 
+## Oops! I made a mistake.  Can you delete my module?
+
+Requests to have modules removed from the CPAN should be directed at the PAUSE admins.  Keep in mind that, if a module contains sensitive information, just deleting it from your CPAN directory is not enough, as it will still reside in the BackPAN. 
+
+If the PAUSE admins approve your request, have them CC noc@metacpan.org so that we can push the right buttons to have your work removed from MetaCPAN as well.
+
 ## What is happening to search.metacpan.org?
 
 search.metacpan.org is currently not under development and has been moved to [[https://js.metacpan.org]]. Please use http://metacpan.org/ instead. If you're motivated, you can help revive js.metacpan.org here: [[https://github.com/CPAN-API/search-metacpan-org]]
