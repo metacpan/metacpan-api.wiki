@@ -1,3 +1,8 @@
+## How can I get involved / who is involved?
+
+* https://metacpan.org/about/resources
+* https://metacpan.org/about/contributors
+
 ## Where can I find the API?
 
 The API is currently in beta status and can be found [[Beta-API-docs]].
