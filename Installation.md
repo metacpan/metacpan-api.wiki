@@ -74,7 +74,7 @@ bin/metacpan release /path/to/cpan/authors/id/{A,B}
 ## Tag the Latest Releases
 
 ```sh
-bin/metacpan latest
+bin/metacpan latest --cpan /path/to/cpan/
 ```
 
 ## Index Author Data
