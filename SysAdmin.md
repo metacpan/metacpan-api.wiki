@@ -72,11 +72,17 @@ Our contact at Dyn is Chris Gonyea <cgonyea@dyn.com>.  Also, alh in #metacpan wo
 
 ### What is the procedure if the server is unreachable?
 
+#### SpeedChilli
+
 If you are a metacpan admin, you can contact `support at speedchilli dot com` - they will only respond to people who are on their list. 
 
 If out of hours, and it is an emergency that cannot wait, then contact `emer-support` instead (again, metacpan admins only). Be aware that people will be woken up to deal with the emergency, so please remain in contact to respond to questions.
 
 Also, if we need to do anything (eg upgrade, reboot etc) which would set off alarms, please email support to let them know beforehand, and again when finished. Try to let them know during office hours if you are planning work out of office hours, and send an email 15-20 mins before starting work. Don't expect a response.
+
+#### Booking.com
+
+Contact the booking staff either by email (ams6@booking.com) or in emergencies by phone (+31207153409). Most problems are better solved on IRC. Our contact on irc.perl.org is `Seveas`.
 
 ### Where are system monitoring reports stored?
 
