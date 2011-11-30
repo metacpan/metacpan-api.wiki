@@ -74,9 +74,10 @@ You can extend the information that is available for your PAUSE ID by uploading 
    ],
    "email" : [
       "david@justatheory.com",
-      "david@kineticode.com",
+      "david@pgexperts.com",
       "david@lunar-theory.com",
-      "david.wheeler@pgexperts.com"
+      "david.wheeler@pgexperts.com",
+      "david.wheeler@iovation.com"
    ],
    "perlmongers" : {
       "name" : "PDX.pm",
