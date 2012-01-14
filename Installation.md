@@ -47,6 +47,10 @@ dzil listdeps --missing | cpanm
 
 ## Run the test suite
 
+The test suite accesses ElasticSearch on port 9900:
+```sh
+bin/elasticsearch -f -Des.http.port=9900 -Des.cluster.name=testing
+```
     prove -lv t/
 
 The test suite has to pass all tests.
