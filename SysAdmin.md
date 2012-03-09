@@ -8,6 +8,12 @@ cd api.metacpan.org
 bin/metacpan release http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-API-0.33.tar.gz --latest
 ````
 
+### How to index all unindexed dists uploaded over the last 24 hours?
+
+`````
+bin/metacpan release --skip --age 24 --latest ~/CPAN/authors/id/
+`````
+
 ### Restarting services
 
 The following services are set up:
@@ -99,6 +105,5 @@ api
 watcher
 
 ### Where are backups stored
-
 
 
