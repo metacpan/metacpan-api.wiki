@@ -6,7 +6,9 @@ We can leave the standard HTTP headers as they are, and use Surrogate-Control (h
 
 `
 /_asset/ - 365 days cache
+
 /static/ - ?
+
 /search  - ?
 `
 
@@ -14,5 +16,6 @@ We can leave the standard HTTP headers as they are, and use Surrogate-Control (h
 
 `
 /api/user - set no cache header
+
 /         - set cache
 `
