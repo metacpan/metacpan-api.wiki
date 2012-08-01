@@ -20,6 +20,8 @@ If you get a "Can't start up: not enough memory" error when trying to start Elas
 sudo apt-get install openjdk-6-jre
 ```
 
+(Note: If you intend to try indexing a full mini-cpan, you may find that ElasticSearch wants to use more open filehandles than your system allows by default. [This script](https://gist.github.com/3230962) can be used to start ES with the appropriate ulimit adjustment).
+
 ## Install cpanminus
 
 If you haven't installed cpanminus already, see [[https://metacpan.org/module/App::cpanminus]]
