@@ -14,6 +14,14 @@ bin/metacpan release http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-
 bin/metacpan release --skip --age 24 --latest ~/CPAN/authors/id/
 `````
 
+### How to index the latest Perl release
+
+`````
+bin/metacpan release --status latest http://cpan.metacpan.org/authors/id/R/RJ/RJBS/perl-5.16.1.tar.bz2
+`````
+
+The above syntax will force the status bit to "latest", which we need to do manually only for new, latest Perl releases.
+
 ### Restarting services
 
 The following services are set up:
@@ -101,5 +109,4 @@ api
 watcher
 
 ### Where are backups stored
-
 
