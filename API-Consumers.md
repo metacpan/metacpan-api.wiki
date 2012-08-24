@@ -1,0 +1,14 @@
+If you have developed an application which uses the MetaCPAN API, please add your app to the list below. Please include:
+
+1. Your app name
+2. An URL for your app (if there is one)
+3. Your name with contact info or a contact URL
+4. The UserAgent name of your app
+
+Allowing your app to have a unique username helps us to better identify incoming traffic and also to get in touch with you if there's a problem.  Listing your app on this page also allows us to get in touch with you regarding important API changes.
+
+## iCPAN
+1. App name: iCPAN
+2. App url: [http://itunes.apple.com/ca/app/icpan/id377340561?mt=8](http://itunes.apple.com/ca/app/icpan/id377340561?mt=8)
+3. Contact: Olaf Alders (https://metacpan.org/author/OALDERS)
+4. UserAgent: "iCPAN Pod2HTML Cacher"
