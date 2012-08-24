@@ -12,3 +12,9 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App url: [http://itunes.apple.com/ca/app/icpan/id377340561?mt=8](http://itunes.apple.com/ca/app/icpan/id377340561?mt=8)
 3. Contact: Olaf Alders (https://metacpan.org/author/OALDERS)
 4. UserAgent: "iCPAN Pod2HTML Cacher"
+
+## cpans (command-line cpan search)
+1. App name: cpans
+2. App URL: https://metacpan.org/module/App::metacpansearch
+3. Contact: Brock Wilcox - awwaiid@thelackthereof.org - http://thelackthereof.org/
+4. UserAgent: LWP
