@@ -18,3 +18,11 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App URL: https://metacpan.org/module/App::metacpansearch
 3. Contact: Brock Wilcox - awwaiid@thelackthereof.org - http://thelackthereof.org/
 4. UserAgent: LWP
+
+
+## Map of CPAN
+1. App name: mapofcpan
+2. App URL: http://mapofcpan.org/
+3. Contact: Grant McLean (https://metacpan.org/author/GRANTM)
+4. UserAgent: User's browser (via JSONP) + URL param application=cpan-map
+5. App Source: https://github.com/grantm/cpan-map
