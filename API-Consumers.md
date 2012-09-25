@@ -26,3 +26,9 @@ Allowing your app to have a unique username helps us to better identify incoming
 3. Contact: Grant McLean (https://metacpan.org/author/GRANTM)
 4. UserAgent: User's browser (via JSONP) + URL param application=cpan-map
 5. App Source: https://github.com/grantm/cpan-map
+
+## MetaCPAN Notify
+1. App name: metacpan_notify.pl
+2. App URL: https://metacpan.org/release/App-MetaCPAN-Gtk2-Notify
+3. Contact: Pavel Shaydo (https://metacpan.org/author/ZWON)
+4. UserAgent: MetaCPAN Notify/$VERSION (starting from version 0.05, before it was libwww-perl)
