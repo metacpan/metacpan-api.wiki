@@ -32,3 +32,9 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App URL: https://metacpan.org/release/App-MetaCPAN-Gtk2-Notify
 3. Contact: Pavel Shaydo (https://metacpan.org/author/ZWON)
 4. UserAgent: MetaCPAN Notify/$VERSION (starting from version 0.05, before it was libwww-perl)
+
+## CPAN Releases
+1. App name: CPAN Releases
+2. App URL: http://pipes.yahoo.com/pipes/pipe.info?_id=485219981268f28db3a1511503b11ceb
+3. Contact: David Dillard (david underscore dillard at symantec dot com)
+4. Unknown (this is a Yahoo Pipe)
