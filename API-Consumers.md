@@ -38,3 +38,9 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App URL: http://pipes.yahoo.com/pipes/pipe.info?_id=485219981268f28db3a1511503b11ceb
 3. Contact: David Dillard (david underscore dillard at symantec dot com)
 4. User Agent: Unknown (this is a Yahoo Pipe)
+
+## Pod::Cpandoc
+1. App name: cpandoc
+2. App URL: https://metacpan.org/module/Pod::Cpandoc
+3. Contact: Shawn M Moore (cpandoc@sartak.org)
+4. User Agent: cpandoc/$VERSION
