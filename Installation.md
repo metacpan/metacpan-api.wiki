@@ -31,8 +31,6 @@ If you haven't installed cpanminus already, see [[https://metacpan.org/module/Ap
 ```sh
 git clone https://github.com/CPAN-API/cpan-api.git
 cd cpan-api
-git submodule init
-git submodule update
 ```
 
 Create a new file `metacpan_server_local.conf` having following content:
@@ -43,8 +41,7 @@ cpan /full/path/to/cpan
 ## Install Dependencies 
 
 ```sh
-dzil authordeps --missing | cpanm
-dzil listdeps --missing | cpanm
+cpanm --installdeps .
 ```
 
 ## Run the test suite
