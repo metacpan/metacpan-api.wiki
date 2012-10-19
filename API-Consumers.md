@@ -44,3 +44,9 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App URL: https://metacpan.org/module/Pod::Cpandoc
 3. Contact: Shawn M Moore (cpandoc@sartak.org)
 4. User Agent: cpandoc/$VERSION
+
+## Dist::Zilla::Role::MetaCPANInterfacer
+1. App name: `$self->mcpan`
+2. App URL: https://metacpan.org/module/Dist::Zilla::Role::MetaCPANInterfacer
+3. Contact: Brendan Byrd (BBYRD@CPAN.org)
+4. User Agent: [`"Mozilla/5.0 ($o; $os) ".blessed($self)."/$v ".$ua->_agent`](https://metacpan.org/source/Dist::Zilla::Role::MetaCPANInterfacer#L73)
