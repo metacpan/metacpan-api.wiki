@@ -54,3 +54,4 @@ If you find yourself to be on search.cpan.org and you want to get redirected to 
 has to be changed to:
 
     http://search.mcpan.org/~xsawyerx/MetaCPAN-API-0.43/lib/MetaCPAN/API.pm
+                  ^
