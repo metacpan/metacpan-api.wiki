@@ -47,7 +47,7 @@ If you do this, be sure to point cpanm to another mirror, as it defaults to sear
 
 ## Can I **manually** redirect links pointing at search.cpan.org to metacpan.org?
 
-If you find yourself to be on search.cpan.org and you want to get redirected to correspondending metacpan page, just change the domain name with search.mcpan.org. For example:
+If you find yourself to be on search.cpan.org and you want to get redirected to corresponding metacpan page, just change the domain name with search.mcpan.org. For example:
 
     http://search.cpan.org/~xsawyerx/MetaCPAN-API-0.43/lib/MetaCPAN/API.pm 
 
