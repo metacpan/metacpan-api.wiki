@@ -32,7 +32,7 @@ If the PAUSE admins approve your request, have them CC noc@metacpan.org so that 
 
 ## What is happening to search.metacpan.org?
 
-search.metacpan.org is currently not under development and has been moved to [[https://js.metacpan.org]]. Please use https://metacpan.org/ instead. If you're motivated, you can help revive js.metacpan.org here: [[https://github.com/CPAN-API/search-metacpan-org]]
+search.metacpan.org is currently not under development and has been moved to [[https://js.metacpan.org]]. Please use https://metacpan.org/ instead. If you're motivated, you can help revive js.metacpan.org here: [[https://github.com/CPAN-API/js-metacpan-org]]
 
 ## Can I **automatically** redirect links pointing at search.cpan.org to metacpan.org?
 
