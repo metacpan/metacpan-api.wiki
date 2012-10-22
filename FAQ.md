@@ -34,7 +34,7 @@ If the PAUSE admins approve your request, have them CC noc@metacpan.org so that 
 
 search.metacpan.org is currently not under development and has been moved to [[https://js.metacpan.org]]. Please use https://metacpan.org/ instead. If you're motivated, you can help revive js.metacpan.org here: [[https://github.com/CPAN-API/search-metacpan-org]]
 
-## Can I automatically redirect links pointing at search.cpan.org to metacpan.org?
+## Can I **automatically** redirect links pointing at search.cpan.org to metacpan.org?
 
 If you decide to use MetaCPAN instead of search.cpan.org you can do that by modifying your <code>hosts</code> file. Add the following lines and all links to search.cpan.org (and links to source code) will be redirected to MetaCPAN:
 
@@ -44,3 +44,13 @@ If you decide to use MetaCPAN instead of search.cpan.org you can do that by modi
 If you do this, be sure to point cpanm to another mirror, as it defaults to search.cpan.org. Here's how:
 
     export PERL_CPANM_OPT="--mirror http://www.cpan.no/" # Insert your closest mirror here. 
+
+## Can I **manually** redirect links pointing at search.cpan.org to metacpan.org?
+
+If you find yourself to be on search.cpan.org and you want to get redirected to correspondenting metacpan page, just change the domain name with search.mcpan.org. For example:
+
+    http://search.cpan.org/~xsawyerx/MetaCPAN-API-0.43/lib/MetaCPAN/API.pm 
+
+has to be changed to:
+
+    http://search.mcpan.org/~xsawyerx/MetaCPAN-API-0.43/lib/MetaCPAN/API.pm
