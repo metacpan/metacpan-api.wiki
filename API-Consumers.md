@@ -50,3 +50,9 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App URL: https://metacpan.org/module/Dist::Zilla::Role::MetaCPANInterfacer
 3. Contact: Brendan Byrd (BBYRD@CPAN.org)
 4. User Agent: [`"Mozilla/5.0 ($o; $os) ".blessed($self)."/$v ".$ua->_agent`](https://metacpan.org/source/Dist::Zilla::Role::MetaCPANInterfacer#L73)
+
+## coderbits
+1. App name: coderbits
+2. App URL: https://coderbits.com
+3. Contact: Scott Smith (social@coderbits.com)
+4. User Agent: curl/7.21.1 (i686-pc-mingw32) libcurl/7.21.1 OpenSSL/0.9.8r zlib/1.2.3
