@@ -118,3 +118,5 @@ EV may seem to take forever to install because the test suite hangs, so you may 
 ```sh
 cpanm --notest EV
 ```
+
+http://pastie.org/5045153
