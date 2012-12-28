@@ -15,8 +15,8 @@ deb-src http://security.debian.org/ squeeze/updates main contrib non-free
 deb http://ftp.us.debian.org/debian/ squeeze-updates main contrib non-free
 deb-src http://ftp.us.debian.org/debian/ squeeze-updates main contrib non-free
 
-deb http://backports.debian.org/debian-backports squeeze-backports main
-deb-src http://backports.debian.org/debian-backports squeeze-backports main
+deb http://backports.debian.org/debian-backports squeeze-backports main non-free
+deb-src http://backports.debian.org/debian-backports squeeze-backports main non-free
 #+end_src
 
 the backports are there only for selected packages. there's no preference set to
@@ -24,13 +24,14 @@ prefer backports for certain things.
 
 Right now that list of packages is:
 
-  - linux-image-3.2.0-0.bpo.3-amd64
+  - linux-image-3.2.0-0.bpo.4-amd64
   - firmware-linux-free
   - firmware-linux-nonfree
+  - firmware-bnx2
 
     as installed through:
-    $ apt-get install -t squeeze-backports linux-image-3.2.0-0.bpo.3-amd64 \
-      firmware-linux-free firmware-linux-nonfree
+    $ apt-get install -t squeeze-backports linux-image-3.2.0-0.bpo.4-amd64 \
+      firmware-linux-free firmware-linux-nonfree firmware-bnx2
 
 In the future, we might also want to install additional backported packages,
 such as munin-node, given how superior munin 2.0 is to older versions.
