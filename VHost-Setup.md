@@ -142,6 +142,21 @@ $ virt-install -n sc2-n1 -r 32768 --vcpus 4 \
   --os-type=linux --os-variant=debiansqueeze
 ````
 then, add the static ip address you configured in the installer to the host
-machine's ~/etc/hosts~:
+machine's `/etc/hosts`:
 
   10.10.23.2 sc2-n1.metacpan.org sc2-n1 n1
+
+## Guest
+
+### Partitions
+
+````
+root          /                  10G
+var           /var               5G
+elasticsearch /var/elasticsearch 90G
+tmp           /tmp               5G
+swap          swap               5G
+metacpan-tmp  /var/tmp/metacpan  100G
+home          /home              10G
+cpan          /var/cpan          40G
+````
