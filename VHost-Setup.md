@@ -159,4 +159,6 @@ swap          swap               5G
 metacpan-tmp  /var/tmp/metacpan  100G
 home          /home              10G
 cpan          /var/cpan          40G
+                                 ----
+                                 265G
 ````
