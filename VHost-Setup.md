@@ -36,6 +36,8 @@ Right now that list of packages is:
 In the future, we might also want to install additional backported packages,
 such as munin-node, given how superior munin 2.0 is to older versions.
 
+### cpufrequtils
+set cpu governor
 ### molly-guard
 cause SSHing to the wrong host is easy
 ### zsh + screen + less
