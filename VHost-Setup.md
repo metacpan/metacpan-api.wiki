@@ -29,7 +29,8 @@ Right now that list of packages is:
   - firmware-linux-nonfree
   - firmware-bnx2
 
-    as installed through:
+as installed through:
+
     $ apt-get install -t squeeze-backports linux-image-3.2.0-0.bpo.4-amd64 \
       firmware-linux-free firmware-linux-nonfree firmware-bnx2
 
