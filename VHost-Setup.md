@@ -36,7 +36,7 @@ Right now that list of packages is:
 In the future, we might also want to install additional backported packages,
 such as munin-node, given how superior munin 2.0 is to older versions.
 
- $ apititude install cpufrequtils molly-guard zsh screen less shorewall libvirt-bin qemu-kvm bridge-utils virtinst sysfsutils rsync
+    $ apititude install cpufrequtils molly-guard zsh screen less shorewall libvirt-bin qemu-kvm bridge-utils virtinst sysfsutils rsync
 
 ### cpufrequtils
 set cpu governor
