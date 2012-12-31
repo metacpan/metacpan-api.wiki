@@ -17,43 +17,42 @@ bin/metacpan release --skip --age 24 --latest ~/CPAN/authors/id/
 ### How to index the latest Perl release
 
 `````
+bin/metacpan release http://cpan.metacpan.org/authors/id/R/RJ/RJBS/perl-5.16.0.tar.bz2
 bin/metacpan release --status latest http://cpan.metacpan.org/authors/id/R/RJ/RJBS/perl-5.16.1.tar.bz2
 `````
 
-The above syntax will force the status bit to "latest", which we need to do manually only for new, latest Perl releases.
+The above syntax will force the status bit to "latest", which we need to do manually only for new, latest Perl releases. Make sure you reindex the predecessor as well.
 
 ### Restarting services
 
 The following services are set up:
 
 ````
-metacpan-web
+metacpan-www
 metacpan-api
 metacpan-rrr
 metacpan-watcher
 elasticsearch
 ````
 
-Each of those services can be restarted by calling `service $name restart` (as superuser). Both `metacpan-web` and `metacpan-api` can also be restarted by the `metacpan` user using the `rc` command, e.g. `rcmetacpan-web restart`.
+Each of those services can be restarted by calling `service $name restart` (as superuser).
 
 ### How to deploy a new version of MetaCPAN-API and MetaCPAN-Web?
 
-Log in as the `metacpan` user (which loads perlbrew automatically), go to the appropriate folder (~/metacpan.org or ~/api.metacpan.org), pull from github and restart the service (`rcmetacpan-web restart` or `rcmetacpan-api restart`).
+Log in as the `metacpan` user (which loads perlbrew automatically), go to the appropriate folder (~/metacpan.org or ~/api.metacpan.org), pull from github and restart the service as root (`rcmetacpan-ww restart` or `rcmetacpan-api restart`).
 
 ### How to increase storage space for ElasticSearch and the CPAN mirror?
 
-The CPAN mirror and the ElasticSearch data are stored in `/srv/cpan` and `/srv/elasticsearch`, respectively. Those are filesystems on top of the LVM LVs `/dev/mapper/metacpan-cpan` and `/dev/mapper/metacpan-elasticsearch`.
+The CPAN mirror and the ElasticSearch data are stored in `/var/cpan` and `/var/elasticsearch`, respectively. Those are filesystems on top of the LVM LVs `/dev/mapper/vg0-cpan` and `/dev/mapper/vg0-elasticsearch`.
 
 To increase the space available on one of them, change the following example, which adds an additional 100 MB for the CPAN mirror. There's no need to unmount anything.
 
 ````
 # Grow the LVM volume
-lvextend -L +100M /dev/mapper/metacpan-cpan
+lvextend -L +100M /dev/mapper/vg0-cpan
 # Extend the filesystem to the fit the new LV size
-resize2fs /dev/mapper/metacpan-cpan
+resize2fs /dev/mapper/vg0-cpan
 ````
-
-Currently there's 26.70 GiB unused space left to allocate for either ElasticSearch or CPAN.
 
 Do **NOT** allocate all the unused space to logical volumes. We need some free space to use by LVM snapshots during the backup process. We haven't actually checked how much spare space we need for that, so let's play it safe and say that *at least* 1.5 GiB should be left alone.
 
@@ -79,6 +78,20 @@ The best place to get started is look at the DynECT Managed DNS Lite User Manual
 https://manage.dynect.net/help
 
 Our contact at Dyn is Chris Gonyea <cgonyea@dyn.com>.  Also, alh in #metacpan works for Dyn and can help with technical issues.
+
+### ByteMark mirror
+
+- IPv4: 46.43.35.68
+- IPv6: 2001:41c8:10:1044::/64
+- rDNS: bm-n1.metacpan.org
+- Serial Console: `dhshell@bm-n1.dhadmin.bytemark.co.uk`
+  SSH key is stored on the server under `/root`
+  See http://www.bytemark.co.uk/consoleshell for more information.
+
+Specs:
+- Intel 5504@2.0GHz
+- 36G RAM
+- 4x300GB 15k RPM SAS
 
 ### What is the procedure if the server is unreachable?
 
@@ -109,4 +122,3 @@ api
 watcher
 
 ### Where are backups stored
-
