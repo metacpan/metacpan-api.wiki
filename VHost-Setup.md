@@ -172,3 +172,5 @@ cpan          /var/cpan          40G
                                  ----
                                  265G
 ````
+
+Make sure you create the `/var/tmp/metacpan` partition with `bytes-per-inode` set to the block size. This filesystem will hold a large number of very small files. Otherwise we will run out of inodes in no time.
