@@ -113,8 +113,7 @@ The ElasticSearch status can be queried from within the box:
 
     $ curl localhost:9200/cpan/_status?pretty
 
-http://munin.metacpan.org/org/metacpan.org/
-
+http://munin.bm-n2.metacpan.org/metacpan.org/bm-n2.metacpan.org/
 http://nagios.omega.pqpq.de/
 
 web
