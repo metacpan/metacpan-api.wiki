@@ -41,6 +41,8 @@ Each of those services can be restarted by calling `service $name restart` (as s
 
 Log in as the `metacpan` user (which loads perlbrew automatically), go to the appropriate folder (~/metacpan.org or ~/api.metacpan.org), pull from github and restart the service as root (`rcmetacpan-ww restart` or `rcmetacpan-api restart`).
 
+For now prereqs can be installed manually with `sudo /home/metacpan/bin/install_modules Foo::Bar`.
+
 ### How to increase storage space for ElasticSearch and the CPAN mirror?
 
 The CPAN mirror and the ElasticSearch data are stored in `/var/cpan` and `/var/elasticsearch`, respectively. Those are filesystems on top of the LVM LVs `/dev/mapper/vg0-cpan` and `/dev/mapper/vg0-elasticsearch`.
