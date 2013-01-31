@@ -50,6 +50,8 @@ The CPAN mirror and the ElasticSearch data are stored in `/var/cpan` and `/var/e
 To increase the space available on one of them, change the following example, which adds an additional 100 MB for the CPAN mirror. There's no need to unmount anything.
 
 ````
+# Show current usage (and what is free, see note below)
+pvscan
 # Grow the LVM volume
 lvextend -L +100M /dev/mapper/vg0-cpan
 # Extend the filesystem to the fit the new LV size
