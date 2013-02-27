@@ -62,3 +62,9 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App URL: https://github.com/miyagawa/cpanminus
 3. Contact: Tatsuhiko Miyagawa
 4. User Agent: cpanminus/$VERSION
+
+## Perlybook.org
+1. App name: Perlybook.org
+2. App URL: http://perlybook.org
+3. Contact: Renee Baecker, http://perl-services.de/kontakt.cgi
+4. Not defined yet, have to search for solutions how to set UA for jquerys' getJSON
