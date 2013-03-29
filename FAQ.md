@@ -20,7 +20,7 @@ Log in to MetaCPAN and you'll be directed to a page where you can edit your auth
 
 Please open an issue or contact us at #metacpan. We will have a look at it and fix it if possible.
 
-## Why can't i find my module?
+## Why can't I find my module?
 
 We wrote the indexer that crawls the CPAN from scratch and it wasn't an easy undertaking. From extracting the tarball to parsing each module many things can go wrong. Please file an [[issue|https://github.com/CPAN-API/cpan-api/issues]] and let us know which module you cannot find and we'll do our best to fix it.
 
@@ -30,13 +30,11 @@ Requests to have modules removed from the CPAN should be directed at the PAUSE a
 
 If the PAUSE admins approve your request, have them CC noc@metacpan.org so that we can push the right buttons to have your work removed from MetaCPAN as well.
 
-## What is happening to search.metacpan.org?
-
-search.metacpan.org is currently not under development and has been moved to [[https://js.metacpan.org]]. Please use https://metacpan.org/ instead. If you're motivated, you can help revive js.metacpan.org here: [[https://github.com/CPAN-API/js-metacpan-org]]
-
 ## Can I **automatically** redirect links pointing at search.cpan.org to metacpan.org?
 
-If you decide to use MetaCPAN instead of search.cpan.org you can do that by modifying your <code>hosts</code> file. Add the following lines and all links to search.cpan.org (and links to source code) will be redirected to MetaCPAN:
+For Chrome users, the [MetaCPAN Helper](https://chrome.google.com/webstore/detail/metacpan-helper/aoioenbjpmccpkincghhjfmeceknpcnb) extension will automatically rewrite search.cpan.org links to MetaCPAN.
+
+You can accomplish the same thing by modifying your <code>hosts</code> file. Add the following lines and all links to search.cpan.org (and links to source code) will be redirected to MetaCPAN:
 
     109.104.113.94 search.cpan.org
     109.104.113.94 cpansearch.perl.org
