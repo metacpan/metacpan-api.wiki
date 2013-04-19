@@ -68,3 +68,11 @@ Allowing your app to have a unique username helps us to better identify incoming
 2. App URL: http://perlybook.org
 3. Contact: Renee Baecker, http://perl-services.de/kontakt.cgi
 4. Not defined yet, have to search for solutions how to set UA for jquerys' getJSON
+
+## rt.cpan.org
+1. App name: rt.cpan.org
+2. App URL: https://rt.cpan.org
+3. Contact: rt-cpan-admin@bestpractical.com
+4. User Agent: CPAN2RT/$VERSION
+
+The general search autocomplete endpoint is also used directly by browsers from client-side JS.
