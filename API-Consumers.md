@@ -75,4 +75,10 @@ Allowing your app to have a unique username helps us to better identify incoming
 3. Contact: rt-cpan-admin@bestpractical.com
 4. User Agent: CPAN2RT/$VERSION
 
+## alfred-metacpan
+1. App name: alfred-metacpan (search metacpan from within the Alfred app launcher)
+2. https://github.com/2shortplanks/alfred-metacpan
+3. Contact: http://twoshortplanks.com/contact
+4. User Agent: alfred-metacpan/0.01
+
 The general search autocomplete endpoint is also used directly by browsers from client-side JS.
