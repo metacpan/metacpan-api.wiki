@@ -26,7 +26,8 @@ Please contribute to the spec on [[tagging]].
 
 ## Join the Discussion
 
-You can also join us on our mailing list: [[http://groups.google.com/group/cpan-api]]
+You can also join us on our mailing list: [[http://lists.scsys.co.uk/cgi-bin/mailman/listinfo/metacpan]]
+([old list archive](http://groups.google.com/group/cpan-api))
 
 And on irc: #metacpan on irc.perl.org
 
