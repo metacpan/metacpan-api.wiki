@@ -109,14 +109,15 @@ Contact the booking staff either by email (ams6@booking.com) or in emergencies b
 
 ### Where are log files stored?
 
-ElasticSearch logs can be found in /opt/elasticsearch-0.20.2/
-
+ElasticSearch logs can be found in /opt/elasticsearch-0.20.2/logs
 
 ### Where are system monitoring reports stored?
 
 The ElasticSearch status can be queried from within the box:
 
     $ curl localhost:9200/cpan/_status?pretty
+
+    $ curl localhost:9200/_cluster/health/cpan_v1?level=shards
 
 http://munin.bm-n2.metacpan.org/metacpan.org/bm-n2.metacpan.org/
 http://nagios.omega.pqpq.de/
