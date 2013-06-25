@@ -107,6 +107,11 @@ We should be able to fix most stuff because we have console access (see above)
 
 Contact the booking staff either by email (ams6@booking.com) or in emergencies by phone (+31207153409). Most problems are better solved on IRC. Our contact on irc.perl.org is `Seveas`.
 
+### Where are log files stored?
+
+ElasticSearch logs can be found in /opt/elasticsearch-0.20.2/
+
+
 ### Where are system monitoring reports stored?
 
 The ElasticSearch status can be queried from within the box:
