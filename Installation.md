@@ -1,9 +1,12 @@
-If you want to run MetaCPAN locally (why not?), here are a few tips to get you started:
+If you want to run MetaCPAN locally, we encourage you to start with a VM: [Metacpan Developer VM](https://github.com/CPAN-API/metacpan-developer)
 
-## Install ElasticSearch
-You can download ElasticSearch at [[http://www.elasticsearch.org/download/]].  Make sure you download the latest version. After you unzip it, run the following command: 
+However, you may still find some info on this page to be of use when troubleshooting your VM.
 
+## Troubleshooting ElasticSearch
+
+You can start ElasticSearch (ES) manually if you need to troubleshoot.
 ```sh
+cd /opt/elasticsearch-0.20.2
 bin/elasticsearch
 ```
 
@@ -22,27 +25,6 @@ sudo apt-get install openjdk-6-jre
 
 (Note: If you intend to try indexing a full mini-cpan, you may find that ElasticSearch wants to use more open filehandles than your system allows by default. [This script](https://gist.github.com/3230962) can be used to start ES with the appropriate ulimit adjustment).
 
-## Install cpanminus
-
-If you haven't installed cpanminus already, see [[https://metacpan.org/module/App::cpanminus]]
-
-## Clone the Git Repositories
-
-```sh
-git clone https://github.com/CPAN-API/cpan-api.git
-cd cpan-api
-```
-
-Create a new file `metacpan_server_local.conf` having following content:
-```
-cpan /full/path/to/cpan
-```
-
-## Install Dependencies 
-
-```sh
-cpanm --installdeps .
-```
 
 ## Run the test suite
 
@@ -52,6 +34,7 @@ bin/elasticsearch -f -Des.http.port=9900 -Des.cluster.name=testing
 ```
 
 ```sh
+cd /home/metacpan/api.metacpan.org
 prove -lv t/
 ```
 
