@@ -36,8 +36,8 @@ For Chrome users, the [MetaCPAN Helper](https://chrome.google.com/webstore/detai
 
 You can accomplish the same thing by modifying your <code>hosts</code> file. Add the following lines and all links to search.cpan.org (and links to source code) will be redirected to MetaCPAN:
 
-    109.104.113.94 search.cpan.org
-    109.104.113.94 cpansearch.perl.org
+    46.43.35.68 search.cpan.org
+    46.43.35.68 cpansearch.perl.org
 
 If you do this, be sure to point cpanm to another mirror, as it defaults to search.cpan.org. Here's how:
 
