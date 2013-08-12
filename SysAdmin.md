@@ -60,6 +60,13 @@ resize2fs /dev/mapper/vg0-cpan
 
 Do **NOT** allocate all the unused space to logical volumes. We need some free space to use by LVM snapshots during the backup process. We haven't actually checked how much spare space we need for that, so let's play it safe and say that *at least* 1.5 GiB should be left alone.
 
+## Need to clean out /var/tmp/metacpan/ ?
+
+`````
+find /var/tmp/metacpan/source/ -maxdepth 2 -type d -mtime +215 | head -5000 | xargs sudo rm -rf
+`````
+This doesn't solve it as such - but cleans up files that haven't been modified/extracted in a long while
+
 ## Network/high level issues
 
 ### Managing DNS
