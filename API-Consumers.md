@@ -82,3 +82,10 @@ The general search autocomplete endpoint is also used directly by browsers from 
 2. https://github.com/2shortplanks/alfred-metacpan
 3. Contact: http://twoshortplanks.com/contact
 4. User Agent: alfred-metacpan/0.01
+
+## analysis.cpantesters.org
+1. app name: analysis.cpantesters.org
+2. URL: http://analysis.cpantesters.org/
+3. contact URL: Andreas König https://metacpan.org/author/ANDK
+4. UserAgent: analysis.cpantesters.org/$VERSION
+
