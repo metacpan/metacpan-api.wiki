@@ -22,7 +22,7 @@ We can leave the standard HTTP headers as they are, and use Surrogate-Control (h
 
 ## Comparing responses (testing against uncached backend)
 
-Caching is hard, and has introduced problems in the past.  If you need to test requests against the real, uncached backends, you can use a proxy and a static IP.  For example, api.metacpan.org (as of 25 Nov 2013):
+Caching is hard and has introduced problems in the past.  If you need to test requests against the real, uncached backends, you can use a proxy and a static IP.  For example, api.metacpan.org (as of 25 Nov 2013):
 
 ```
 plackup -p 9200 -MPlack::App::Proxy -e '
