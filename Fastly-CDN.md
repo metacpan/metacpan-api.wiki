@@ -19,3 +19,17 @@ We can leave the standard HTTP headers as they are, and use Surrogate-Control (h
 
 /         - set cache
 ```
+
+## Comparing responses (testing against uncached backend)
+
+Caching is hard, and has introduced problems in the past.  If you need to test requests against the real, uncached backends, you can use a proxy and a static IP.  For example, api.metacpan.org (as of 25 Nov 2013):
+
+```
+plackup -p 9200 -MPlack::App::Proxy -e '
+    my $p = Plack::App::Proxy->new(remote => "http://46.43.35.68", preserve_host_header => 1)->to_app;
+    sub {
+        $_[0]->{HTTP_HOST} = "api.metacpan.org:80";
+        $p->(@_);
+    }
+' 
+```
