@@ -20,7 +20,7 @@ We're just in the very early stages, but if you want to play with it, check out 
 
 ## Roadmap
 
-Currently, MetaCPAN is developed as part of a Google Summer of Code project. The project'S roadmap can be found at https://www.pivotaltracker.com/projects/252059 (enable the ICEBOX to see upcoming tasks).
+[[2014 Roadmap|roadmap]]
 
 Please contribute to the spec on [[tagging]].
 
