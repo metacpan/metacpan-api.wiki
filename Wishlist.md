@@ -26,6 +26,9 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 ## UI
 
+#### Recent pages
+ * ["Recent" page with more precise timing?](/CPAN-API/metacpan-web/issues/780)
+ 
 #### Changes file
 
  * [use anchor tags in Changes file for each version](/CPAN-API/metacpan-web/issues/718)
