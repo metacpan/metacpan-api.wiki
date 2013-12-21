@@ -2,9 +2,10 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 ## Searching
 
-#### Regex searches
+#### Searches input formats (e.g. regexes)
  * [Issue 953](/CPAN-API/metacpan-web/issues/953)
  * [Issue 109](/CPAN-API/metacpan-web/issues/109)
+ * [Type-based searches à la search.cpan.org](/CPAN-API/metacpan-web/issues/287)
 
 #### Elastic search
  * [Issue 740](/CPAN-API/metacpan-web/issues/740) - Don't use prefix queries/filters
@@ -20,6 +21,9 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Improved results / links
  * [Flag unauthorised releases](/CPAN-API/metacpan-web/issues/706)
  * [Orphan dists get presented with a wrong / confusing link](/CPAN-API/metacpan-web/issues/707)
+
+#### New searches
+ * [List of new modules](/CPAN-API/metacpan-web/issues/326)
 
 ## Account
  * ['star' dists](/CPAN-API/metacpan-web/issues/413) - to flag interest instead of approval
@@ -43,3 +47,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Search suggestion chosen by mouse pointer placement](/CPAN-API/metacpan-web/issues/744)
 
 #### Distribution
+ * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - Anyone remember the site!?
