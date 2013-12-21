@@ -17,6 +17,10 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Not expected results
  * [Issue 709](/CPAN-API/metacpan-web/issues/709)
 
+#### Improved results / links
+ * [Flag unauthorised releases](/CPAN-API/metacpan-web/issues/706)
+ * [Orphan dists get presented with a wrong / confusing link](/CPAN-API/metacpan-web/issues/707)
+
 ## Account
  * ['star' dists](/CPAN-API/metacpan-web/issues/413) - to flag interest instead of approval
 
@@ -25,3 +29,9 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Changes file
 
  * [use anchor tags in Changes file for each version](/CPAN-API/metacpan-web/issues/718)
+
+#### Search form
+ * [Search suggestion chosen by mouse pointer placement](/CPAN-API/metacpan-web/issues/744)
+
+#### Distribution
+ * [Display RT issue count if <0, even if issues are 
