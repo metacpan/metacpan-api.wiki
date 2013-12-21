@@ -3,13 +3,13 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 ## Searching
 
 #### Searches input formats (e.g. regexes)
- * [Issue 953](/CPAN-API/metacpan-web/issues/953)
- * [Issue 109](/CPAN-API/metacpan-web/issues/109)
+ * [Regex search](/CPAN-API/metacpan-web/issues/953)
+ * [Regex like string](/CPAN-API/metacpan-web/issues/109)
  * [Type-based searches à la search.cpan.org](/CPAN-API/metacpan-web/issues/287)
  * [CPAN test report format](/CPAN-API/metacpan-web/issues/547)
 
 #### Elastic search
- * [Issue 740](/CPAN-API/metacpan-web/issues/740) - Don't use prefix queries/filters
+ * [Don't use prefix queries/filters](/CPAN-API/metacpan-web/issues/740)
 
 #### SEO
  * [Support http](/CPAN-API/metacpan-web/issues/714) - for stumbleupon etc
@@ -17,7 +17,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 ## Results
 
 #### Not expected results
- * [Issue 709](/CPAN-API/metacpan-web/issues/709)
+ * [version.pm](/CPAN-API/metacpan-web/issues/709)
 
 #### Improved results / links
  * [Flag unauthorised releases](/CPAN-API/metacpan-web/issues/706)
