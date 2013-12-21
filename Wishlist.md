@@ -24,7 +24,13 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 ## Account
  * ['star' dists](/CPAN-API/metacpan-web/issues/413) - to flag interest instead of approval
 
+## Author
+ * [Show releases superceded by newer releases of other authors](/CPAN-API/metacpan-web/issues/458) 
+
 ## UI
+
+#### Profile
+ * [No warning about leaving page profile page with unsaved edits](/CPAN-API/metacpan-web/issues/804)
 
 #### Recent pages
  * ["Recent" page with more precise timing?](/CPAN-API/metacpan-web/issues/780)
