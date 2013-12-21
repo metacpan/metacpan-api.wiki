@@ -26,6 +26,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 #### New searches
  * [List of new modules](/CPAN-API/metacpan-web/issues/326)
+ * [CPAN News: Following modules, authors, and author blogs](/CPAN-API/metacpan-web/issues/799)
 
 ## Account
  * ['star' dists](/CPAN-API/metacpan-web/issues/413) - to flag interest instead of approval
@@ -35,12 +36,14 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Author newsfeed mashup of github and twitter activity](/CPAN-API/metacpan-web/issues/110)
  * [Show who ++'ed my modules](/CPAN-API/metacpan-web/issues/814)
  * [Google Analytics For Module Pages](/CPAN-API/metacpan-web/issues/888)
+ * [Add bitcoin and paypal donations](/CPAN-API/metacpan-web/issues/675)
 
 ## UI
 
  * [Mobile / print friendly UI](/CPAN-API/metacpan-web/issues/748)
  * [Rating UI](/CPAN-API/metacpan-web/issues/542)
  * [Font too small](/CPAN-API/metacpan-web/issues/997)
+ * [Text color not set](/CPAN-API/metacpan-web/issues/954)
 
 #### Profile
  * [No warning about leaving page profile page with unsaved edits](/CPAN-API/metacpan-web/issues/804)
