@@ -3,4 +3,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 # Searching
 
 ### Regex searches
- * [Issue 953](https://github.com/CPAN-API/metacpan-web/issues/953)
+ * [Issue 953](/CPAN-API/metacpan-web/issues/953)
