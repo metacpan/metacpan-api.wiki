@@ -33,10 +33,14 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 ## Author
  * [Show releases superceded by newer releases of other authors](/CPAN-API/metacpan-web/issues/458) 
  * [Author newsfeed mashup of github and twitter activity](/CPAN-API/metacpan-web/issues/110)
+ * [Show who ++'ed my modules](/CPAN-API/metacpan-web/issues/814)
+ * [Google Analytics For Module Pages](/CPAN-API/metacpan-web/issues/888)
 
 ## UI
 
  * [Mobile / print friendly UI](/CPAN-API/metacpan-web/issues/748)
+ * [Rating UI](/CPAN-API/metacpan-web/issues/542)
+ * [Font too small](/CPAN-API/metacpan-web/issues/997)
 
 #### Profile
  * [No warning about leaving page profile page with unsaved edits](/CPAN-API/metacpan-web/issues/804)
@@ -53,10 +57,11 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 #### Search results
  * [when a search only returns one item, just display that item](/CPAN-API/metacpan-web/issues/777)
- * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793)
+ * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793) [see also](/CPAN-API/metacpan-web/issues/913) [and](/CPAN-API/metacpan-web/issues/922)
 
 #### Distribution
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - Anyone remember the site!?
  * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
  * [Badges](/CPAN-API/cpan-api/issues/261)
+ * [Show if abandoned](/CPAN-API/metacpan-web/issues/653)
 
