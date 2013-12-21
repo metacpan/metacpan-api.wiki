@@ -53,7 +53,9 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 #### Search results
  * [when a search only returns one item, just display that item](/CPAN-API/metacpan-web/issues/777)
+ * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793)
 
 #### Distribution
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - Anyone remember the site!?
+ * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
 
