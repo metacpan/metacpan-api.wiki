@@ -34,4 +34,3 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Search suggestion chosen by mouse pointer placement](/CPAN-API/metacpan-web/issues/744)
 
 #### Distribution
- * [Display RT issue count if <0, even if issues are 
