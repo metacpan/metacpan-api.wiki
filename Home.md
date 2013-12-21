@@ -24,6 +24,10 @@ We're just in the very early stages, but if you want to play with it, check out 
 
 Please contribute to the spec on [[tagging]].
 
+## Suggested Features
+
+[[Suggested features|wishlist]]
+
 ## Join the Discussion
 
 You can also join us on our mailing list: [[http://lists.scsys.co.uk/cgi-bin/mailman/listinfo/metacpan]]
