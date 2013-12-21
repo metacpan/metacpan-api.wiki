@@ -58,4 +58,5 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Distribution
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - Anyone remember the site!?
  * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
+ * [Badges](/CPAN-API/cpan-api/issues/261)
 
