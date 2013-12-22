@@ -61,9 +61,10 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 #### Search results
  * [when a search only returns one item, just display that item](/CPAN-API/metacpan-web/issues/777)
- * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793) [see also](/CPAN-API/metacpan-web/issues/913) [and](/CPAN-API/metacpan-web/issues/922)
+ * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793) | [see also 913](/CPAN-API/metacpan-web/issues/913) | [see also 922](/CPAN-API/metacpan-web/issues/922) | [see also 764](/CPAN-API/metacpan-web/issues/764)
  * [Permalink for pod sections](/CPAN-API/metacpan-web/issues/13)
  * [Task::Kensho link](/CPAN-API/metacpan-web/issues/616)
+ * [Anchor to code examples](/CPAN-API/metacpan-web/issues/833)
 
 #### Distribution
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - http://perlybook.org/
