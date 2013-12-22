@@ -25,6 +25,10 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Orphan dists get presented with a wrong / confusing link](/CPAN-API/metacpan-web/issues/707)
  * [Wrong previous versions and not found links](/CPAN-API/metacpan-web/issues/982)
 
+#### RSS
+ * [RSS html escape](/CPAN-API/metacpan-web/issues/987)
+ * [Add changes to RSS](/CPAN-API/metacpan-web/issues/989)
+
 #### New searches
  * [List of new modules](/CPAN-API/metacpan-web/issues/326)
  * [CPAN News: Following modules, authors, and author blogs](/CPAN-API/metacpan-web/issues/799)
