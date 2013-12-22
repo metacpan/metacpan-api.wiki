@@ -10,6 +10,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 #### Elastic search
  * [Don't use prefix queries/filters](/CPAN-API/metacpan-web/issues/740)
+ * [Index 06perms](/CPAN-API/metacpan-web/issues/641) and [this](/CPAN-API/metacpan-web/issues/462)
 
 #### SEO
  * [Support http](/CPAN-API/metacpan-web/issues/714) - for stumbleupon etc
@@ -61,6 +62,8 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Search results
  * [when a search only returns one item, just display that item](/CPAN-API/metacpan-web/issues/777)
  * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793) [see also](/CPAN-API/metacpan-web/issues/913) [and](/CPAN-API/metacpan-web/issues/922)
+ * [Permalink for pod sections](/CPAN-API/metacpan-web/issues/13)
+ * [Task::Kensho link](/CPAN-API/metacpan-web/issues/616)
 
 #### Distribution
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - http://perlybook.org/
