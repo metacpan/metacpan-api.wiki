@@ -63,7 +63,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793) [see also](/CPAN-API/metacpan-web/issues/913) [and](/CPAN-API/metacpan-web/issues/922)
 
 #### Distribution
- * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - Anyone remember the site!?
+ * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - http://perlybook.org/
  * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
  * [Badges](/CPAN-API/cpan-api/issues/261)
  * [Show if abandoned](/CPAN-API/metacpan-web/issues/653)
