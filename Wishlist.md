@@ -35,6 +35,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 ## Account
  * ['star' dists](/CPAN-API/metacpan-web/issues/413) - to flag interest instead of approval
+ * [More info on account links](/CPAN-API/metacpan-web/issues/961)
 
 ## Author
  * [Show releases superceded by newer releases of other authors](/CPAN-API/metacpan-web/issues/458) 
