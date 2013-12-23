@@ -85,3 +85,5 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Pod -> syntax highlighting hints for code blocks](/CPAN-API/metacpan-web/issues/605)
  * [provide and show status images](/CPAN-API/metacpan-web/issues/890)
  * [unhelpful =head1 NAME fix?](/CPAN-API/metacpan-web/issues/885)
+ * [source with Line directives to show multiple line number columns](/CPAN-API/metacpan-web/issues/958)
+ * [prereq diff](/CPAN-API/metacpan-web/issues/995)
