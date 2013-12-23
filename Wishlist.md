@@ -59,6 +59,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Changes file
 
  * [use anchor tags in Changes file for each version](/CPAN-API/metacpan-web/issues/718)
+ * [Handle GNU style files vs Changlog](/CPAN-API/metacpan-web/issues/754)
 
 #### Search form
  * [Search suggestion chosen by mouse pointer placement](/CPAN-API/metacpan-web/issues/744)[and](/CPAN-API/metacpan-web/issues/993)
