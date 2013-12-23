@@ -26,8 +26,9 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Orphan dists get presented with a wrong / confusing link](/CPAN-API/metacpan-web/issues/707)
  * [Wrong previous versions and not found links](/CPAN-API/metacpan-web/issues/982)
 
-#### RSS
+#### RSS / Subscription
  * [Add changes to RSS](/CPAN-API/metacpan-web/issues/989)
+ * [Subscribe to modules for notification](/CPAN-API/metacpan-web/issues/327)
 
 #### New searches
  * [List of new modules](/CPAN-API/metacpan-web/issues/326)
@@ -82,3 +83,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Track and report on views/downloads](/CPAN-API/metacpan-web/issues/794) - Large - maybe via fastly and streaming logs?
  * [Display primary author](/CPAN-API/metacpan-web/issues/940)
  * [Pod -> syntax highlighting hints for code blocks](/CPAN-API/metacpan-web/issues/605)
+ * [provide and show status images](/CPAN-API/metacpan-web/issues/890)
