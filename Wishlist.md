@@ -73,6 +73,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Permalink for pod sections](/CPAN-API/metacpan-web/issues/13)
  * [Task::Kensho link](/CPAN-API/metacpan-web/issues/616)
  * [Anchor to code examples](/CPAN-API/metacpan-web/issues/833)
+ * [order date - e.g. author page](/CPAN-API/metacpan-web/issues/241)
 
 #### Distribution
  * ["Ignore Whitespace" switch in diff view](/CPAN-API/metacpan-web/issues/813) - small
