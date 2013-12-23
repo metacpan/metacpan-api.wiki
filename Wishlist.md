@@ -11,6 +11,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Elastic search
  * [Don't use prefix queries/filters](/CPAN-API/metacpan-web/issues/740)
  * [Index 06perms](/CPAN-API/metacpan-web/issues/641) | [see also 462](/CPAN-API/metacpan-web/issues/462) | [see also 952](/CPAN-API/metacpan-web/issues/952)
+ * [split out the pause ID, email address and put them in separate fields](/CPAN-API/metacpan-web/issues/826) - so can list author's contributions on author page
 
 #### SEO
  * [Support http](/CPAN-API/metacpan-web/issues/714) - for stumbleupon etc
