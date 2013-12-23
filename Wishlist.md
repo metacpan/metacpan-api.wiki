@@ -81,3 +81,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Show if abandoned](/CPAN-API/metacpan-web/issues/653)
  * [Track and report on views/downloads](/CPAN-API/metacpan-web/issues/794) - Large - maybe via fastly and streaming logs?
  * [Display primary author](/CPAN-API/metacpan-web/issues/940)
+ * [Pod -> syntax highlighting hints for code blocks](/CPAN-API/metacpan-web/issues/605)
