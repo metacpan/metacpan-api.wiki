@@ -75,4 +75,6 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
  * [Badges](/CPAN-API/cpan-api/issues/261)
  * [Show if abandoned](/CPAN-API/metacpan-web/issues/653)
+ * [Track and report on views/downloads](/CPAN-API/metacpan-web/issues/794) - Large - maybe via fastly and streaming logs?
+ * [Display primary author](/CPAN-API/metacpan-web/issues/940)
 
