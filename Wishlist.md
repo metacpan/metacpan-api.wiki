@@ -88,3 +88,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [unhelpful =head1 NAME fix?](/CPAN-API/metacpan-web/issues/885)
  * [source with Line directives to show multiple line number columns](/CPAN-API/metacpan-web/issues/958)
  * [prereq diff](/CPAN-API/metacpan-web/issues/995)
+ * Show CPANTS score (percentage) next to the CPANTS link in left sidebar - small
