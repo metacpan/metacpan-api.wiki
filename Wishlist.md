@@ -45,6 +45,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Show who ++'ed my modules](/CPAN-API/metacpan-web/issues/814)
  * [Google Analytics For Module Pages](/CPAN-API/metacpan-web/issues/888)
  * [Add bitcoin and paypal donations](/CPAN-API/metacpan-web/issues/675)
+ * Add link to CPANTS (e.g. http://cpants.cpanauthors.org/author/ETHER) and include Kwalitee ranking - small
 
 ## UI
 
