@@ -207,8 +207,10 @@ Renewing the certs from StartSSL requires:
    problems.  If you regenerate a CSR, make sure it matches the key!
    Compare the output of:
 
+````
     openssl rsa -noout -modulus < server.key | sha1sum
     openssl req -noout -modulus < new.csr | sha1sum
+````
 
 3. Save the new public cert to `<dns-name>/server.pub`
 4. Run `chain-to-startssl <dns-name>` to generate a server.crt with the
@@ -218,7 +220,8 @@ Renewing the certs from StartSSL requires:
 6. Manually verify that everything worked!
 7. Commit your changes to the local git repo:
 
+````
     cd /etc/puppet/private/bm-n2/ssl
     sudo git add -A
     sudo git commit --author='Your Name <you@example.com>'
-
+````
