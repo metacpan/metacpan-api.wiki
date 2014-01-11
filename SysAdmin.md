@@ -171,6 +171,12 @@ replace easily if overwritten during a botched update.
 
 ### Current certificates
 
+Only four vhosts currently use SSL.  You can check which vhosts expect
+SSL with a grep like:
+
+    cd /etc/puppet
+    git grep -P '(nginx::vhost|ssl)' modules/metacpan/manifests/web
+
 #### api.metacpan.org
 
 Good for api.metacpan.org and metacpan.org.  Only used by api.  Minted by trs.
