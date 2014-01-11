@@ -134,3 +134,85 @@ api
 watcher
 
 ### Where are backups stored
+
+## SSL certificates
+
+Certificates are currently minted by [StartSSL]() using their free Class
+1 level process.  The Class 1 level certs are good for one year, cover a
+top-level domain as well as a subdomain, and only require minimal
+personal identity information (name, email, physical address, phone).
+Best of all, they're free.  The only caveat is that you cannot mint a
+cert if an existing cert exists for the same DNS name and the existing
+cert's expiry is more than two weeks out.  To do so would first require
+a 25$ revocation fee for the original cert before being able to mint a
+new one.
+
+### Where are certs stored?
+
+Certificates are stored in `/etc/puppet/private/bm-n2/ssl/<dns-name>`.
+Each DNS name directory contains:
+
+* server.key - Copy of the 2048-bit RSA private key
+* server.csr - Certificate Signing Request sent to StartSSL
+* server.pub - Public cert provided by StartSSL
+* server.crt - Combined public cert + intermediate cert + StartSSL CA root
+
+The combined server.crt file is generated using the
+`/etc/puppet/private/bm-n2/ssl/chain-to-startssl`
+script and files in `/etc/puppet/private/bm-n2/ssl/startssl-ca`.
+
+The server.key for api.metacpan.org, cpan.metacpan.org, and metacpan.org
+is a copy of 2014-01-09.key.  Sharing a private key makes renewing certs
+easier.  Note that currently www.metacpan.org has a different key.
+
+The containing directory, `ssl/`, is a local git repository.  This aids
+in not losing our keys or certs, which may be hard or impossible to
+replace easily if overwritten during a botched update.
+
+### Current certificates
+
+#### api.metacpan.org
+
+Good for api.metacpan.org and metacpan.org.  Only used by api.  Minted by trs.
+
+#### cpan.metacpan.org
+
+Good for cpan.metacpan.org and metacpan.org.  Used by both DNS names.
+Minted by trs.
+
+#### metacpan.org
+
+Copy of cpan.metacpan.org files.  See above.
+
+#### www.metacpan.org
+
+Good for www.metacpan.org and metacpan.org.  Only used by www. before
+redirection.  Minted by Olaf.
+
+### Renewing certificates
+
+Renewing the certs from StartSSL requires:
+
+1. Re-validate control over metacpan.org via their process.  Email to
+   hostmaster@ or webmaster@metacpan.org will both go to
+   noc@metacpan.org where you can see it.
+2. Skip their private key generation step and supply a CSR
+   directly.  You can and _should_ reuse the existing CSRs to avoid
+   problems.  If you regenerate a CSR, make sure it matches the key!
+   Compare the output of:
+
+    openssl rsa -noout -modulus < server.key | sha1sum
+    openssl req -noout -modulus < new.csr | sha1sum
+
+3. Save the new public cert to `<dns-name>/server.pub`
+4. Run `chain-to-startssl <dns-name>` to generate a server.crt with the
+   appropriate certificate chain.
+5. Install new certs and restart services by running puppet:
+   `/etc/puppet/run.sh`
+6. Manually verify that everything worked!
+7. Commit your changes to the local git repo:
+
+    cd /etc/puppet/private/bm-n2/ssl
+    sudo git add -A
+    sudo git commit --author='Your Name <you@example.com>'
+
