@@ -39,6 +39,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [More info on account links](/CPAN-API/metacpan-web/issues/961)
  * [Login via OpenID](/CPAN-API/metacpan-web/issues/254)
  * [Delete all information}(/CPAN-API/metacpan-web/issues/1040) associated with an account
+ * [Merge two accounts}(/CPAN-API/metacpan-web/issues/1040)
 
 ## Author
  * [Show releases superceded by newer releases of other authors](/CPAN-API/metacpan-web/issues/458) 
