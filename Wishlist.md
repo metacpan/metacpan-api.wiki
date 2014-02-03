@@ -97,4 +97,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 ## Misc
 
-* Host [github-meets-cpan](http://github.com/plu/github-meets-cpan) (https://github.com/CPAN-API/metacpan-web/issues/1052)
+* Host [github-meets-cpan](http://github.com/plu/github-meets-cpan).  Low traffic.
