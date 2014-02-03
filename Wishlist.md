@@ -48,6 +48,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Google Analytics For Module Pages](/CPAN-API/metacpan-web/issues/888)
  * [Add bitcoin and paypal donations](/CPAN-API/metacpan-web/issues/675)
  * Add link to CPANTS (e.g. http://cpants.cpanauthors.org/author/ETHER) and include Kwalitee ranking - small
+ * [Notify the author (by E-mail/etc.) when MetaCPAN was unable to index a new release of the distribution, while mentioning the error](/CPAN-API/metacpan-web/issues/1051) 
 
 ## UI
 
