@@ -81,6 +81,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [order date - e.g. author page](/CPAN-API/metacpan-web/issues/241)
 
 #### Distribution
+ * [Include author from META in the "Contributors" Section](https://github.com/CPAN-API/metacpan-web/issues/1090)
  * ["Ignore Whitespace" switch in diff view](/CPAN-API/metacpan-web/issues/813) - small
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - http://perlybook.org/
  * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
