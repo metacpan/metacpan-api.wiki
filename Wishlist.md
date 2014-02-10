@@ -75,7 +75,6 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [when a search only returns one item, just display that item](/CPAN-API/metacpan-web/issues/777)
  * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793) | [see also 913](/CPAN-API/metacpan-web/issues/913) | [see also 922](/CPAN-API/metacpan-web/issues/922) | [see also 764](/CPAN-API/metacpan-web/issues/764) | [see also 883](/CPAN-API/metacpan-web/issues/883)
  * Split reverse dependencies out by phase (configure, build, runtime, test, develop)
- * [Permalink for pod sections](/CPAN-API/metacpan-web/issues/13)
  * [Task::Kensho link](/CPAN-API/metacpan-web/issues/616)
  * [Anchor to code examples](/CPAN-API/metacpan-web/issues/833)
  * [order date - e.g. author page](/CPAN-API/metacpan-web/issues/241)
