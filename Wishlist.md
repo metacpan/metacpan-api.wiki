@@ -41,6 +41,11 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Delete all information](/CPAN-API/metacpan-web/issues/1040) associated with an account
  * [Merge two accounts](/CPAN-API/metacpan-web/issues/1040)
 
+## User pages - a public page for every user (even non-authors)
+ * Links to favs
+ * Other meta info
+ * [Users who have X profile, e.g. twitter](/CPAN-API/metacpan-web/issues/1099)
+
 ## Author
  * [Show releases superceded by newer releases of other authors](/CPAN-API/metacpan-web/issues/458) 
  * [Author newsfeed mashup of github and twitter activity](/CPAN-API/metacpan-web/issues/110)
