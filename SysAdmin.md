@@ -225,3 +225,117 @@ Renewing the certs from StartSSL requires:
     sudo git add -A
     sudo git commit --author='Your Name <you@example.com>'
 ````
+
+## Notes from attempted upgrade on 2014-02-21
+
+````
+[15:55:46]  <rafl>	 how do i get a serial console on bm-n1?
+[15:56:44] ranguard	 doesn't know - anyone else ?
+[15:56:58]  <rwstauner>	 oalders?
+[15:57:03]  <oalders>	 no idea
+[15:57:15]  <oalders>	 mo is mostly the person who messed around on bm-n1
+[15:57:19]  <rwstauner>	 i thought i remembered hearing about someone doing it before
+[15:57:22]  <oalders>	 and it's 4 AM where he is
+[15:57:26]  <rwstauner>	 d'oh
+[15:57:35]  <rafl>	 oh well
+[15:59:07]  <rwstauner>	 this page doesn't say "how" just that it exists http://www.bytemark.co.uk/support/technical_documents/consoleshell
+[15:59:10] ranguard	 finds an email saying there is one!
+[16:00:31]  <rwstauner>	 The password for the console shell will be the same as the root password we
+[16:00:31]  <rwstauner>	 originally set for your VM. If you cant remember this it will be in an email that we sent when you signed up.
+[16:00:31]  <oalders>	 i didn't realize we could actually power cycle the machine
+[16:01:51]  <oalders>	 i found that email from mo as well "We also have access to a remote console"
+[16:01:58]  <oalders>	 but no email on how to get to this console
+[16:03:03]  <ranguard>	 mo: ^^ could you send instructions to noc@metacpan.org please (for future reference) :)
+[16:03:34]  <rafl>	 alright. backup done
+[16:03:38]  <rafl>	 let's try this new kernel
+[16:06:19]  <rafl>	 did i break shit on the first step already? :)
+[16:06:24]  <rafl>	 seems like it's taking awfully long to boot
+[16:06:58]  <ranguard>	 probably not fschecked in a long time?
+[16:07:25]  <ranguard>	 does lvm have that issue?
+[16:08:47]  <rafl>	 doesn't look like there's a lot of io going on
+[16:09:08]  <ranguard>	 so maybe you did break shit :)
+[16:09:51]  <rafl>	 yay
+[16:12:04] rafl	 reboots back to the old kernel
+[16:14:03]  <oalders>	 so no joy on the kernel?
+[16:14:21]  <rafl>	 not yet apparently
+[16:15:08]  <rafl>	 nor on the old one it seems
+[16:18:19]  <ranguard>	 I never liked the site that much in anycase :)
+[16:18:31]  <rafl>	 heh
+[16:23:16]  <rafl>	 *sigh*
+[16:23:27]  <rafl>	 and of course the volume groups on n1 and n2 have the same names
+[16:39:38]  <rafl>	 alright.. looks like the old kernel is finally booting again
+[16:39:50]  <rafl>	 at least there's lots of cpu usage from n2
+[16:39:50]  <ranguard>	 rafl++
+[16:39:54] rafl	 gives it a couple of minutes
+[16:39:57]  <rwstauner>	 :-)
+[16:41:02]  <rafl>	 it's really annoying that the serial console to n2 doesn't work
+[16:41:13]  <rafl>	 no idea what's actually going on in the vm as it boots
+[16:42:37]  <rafl>	 man. this wasn't how i thought i'd spend my friday evening :-/
+[16:42:49]  <rwstauner>	 :-/
+[16:42:52]  <rwstauner>	 :-(
+[16:42:56]  <ranguard>	 :(
+[16:43:02]  <rwstauner>	 i can't remember how to log into n1
+[16:43:56]  <ranguard>	 rwstauner: 46.43.35.68 port 22
+[16:44:28]  <rwstauner>	 oh silly me
+[16:44:37]  <rwstauner>	 i tried 2201 and 4010
+[16:45:05]  <oalders>	 rafl: anything you need help with?
+[16:46:29]  <rafl>	 fixing the thing? :)
+[16:48:16]  <oalders>	 :D
+[16:52:27]  <rafl>	 ah. finally.. an early boot console
+[16:55:24]  <rafl>	 it appears as if the initrd doesn't set up the logical volumes anymore, even though both the initrd and the kernel have the same checksum in /boot as they have in yesterday's backup before we touched anything
+[16:55:52]  <rafl>	 i think i'm just gonna bring it up manually
+[16:59:23]  <rafl>	 it appears the last reboot of n2 was in october last year. does that sound about right?
+[17:00:23]  <oalders>	 that was probably when the box got moved physically
+[17:01:06]  <rafl>	 alright.. let's see what backups i got. something in the early boot must've changed since then and today before we started
+[17:04:05]  <ranguard>	 woo, ssh access :)
+[17:04:42]  <rafl>	 http://gist.github.com/2d6ee6504916813975c8
+[17:05:00]  <rafl>	 the grub.cfg changes are irrelevant
+[17:05:34]  <rafl>	 but someone seems to have overwritten the initrd and kernel with something that doesn't actually boot without problems anymore
+[17:05:50]  <rwstauner>	 oh dear
+[17:06:49]  <rafl>	 alright
+[17:06:58]  <ranguard>	 I upgraded: apache2-utils base-files file libmagic1 tzdata tzdata-java
+[17:07:12]  <rafl>	 so we're not gonna do any system upgrade this evening
+[17:07:41]  <rafl>	 i wanna take some time to go through those two initrds and find what's causing the trouble we're seeing from just trying to reboot into the kernel we had running for months
+[17:07:50]  <ranguard>	 fair enough
+[17:08:06]  <ranguard>	 we can also get the console info from mo
+[17:08:29]  <rafl>	 we could do it today, but i'm afraid that'd kinda late and i'd start making dumb mistakes
+[17:08:42]  <ranguard>	 there is no rush
+[17:08:49]  <rafl>	 so until we give upgrading another try, could you guys please have a look at n2 and see what's going on?
+[17:09:13]  <rafl>	 ES seems like it's spinning
+[17:09:26]  <rafl>	 but maybe it's just still spinning up or something?
+[17:09:47] ranguard	 takes down the www
+[17:09:54]  <oalders>	 ES takes a while to warm up
+[17:10:35]  <ranguard>	 that's what was thrassing cpu, starting up again...
+[17:11:33]  <ranguard>	 home page loading
+[17:12:21]  <rafl>	 alright. looks like stuff is pretty much back to normal, albeit somewhat slow while the caches are warming up
+[17:12:39]  <ranguard>	 thanks for trying rafl, really glad we had you looking at it, think we'd have been stuffed otherwise!
+[17:12:58]  <ranguard>	 this makes it really clear we MUST get a second machine
+[17:13:50]  <oalders>	 yeah, if things go badly we've got a huge problem to deal with
+[17:14:12]  <ranguard>	 also upgrade ES to version 1 so we can take backups to S3
+[17:14:42]  <oalders>	 right
+[17:15:07]  <rafl>	 http://gist.github.com/a432c6a0ecfa49f3d5e3
+[17:15:38]  <rafl>	 when did we ever have mdraid on bm-n2?
+[17:17:50]  <ranguard>	 mo and you setup all the disk stuff
+[17:19:11]  <rafl>	 to my knowledge, we never had any dmraid on that machine
+[17:19:54]  <rafl>	 http://gist.github.com/98049516e57dd8328aa0 is the only other change i can find in the early boot process
+[17:20:26]  <rafl>	 that should be fine, though, as the UUID and the device path refer to the same device
+[17:21:16]  <rafl>	 unless perhaps that difference changes how the initramfs enables the lvm volumes?
+[17:21:24]  <rafl>	 very much doubt that
+[17:21:24] ranguard	 needs to head to bed now
+[17:22:03]  <rafl>	 night, ranguard. thanks for your help
+[17:22:06]  <ranguard>	 we'll have to try again another day
+[17:22:16]  <ranguard>	 heh, I just watched - you were to superstar :)
+[17:22:48] ranguard	 waves - ttfn
+[17:25:11]  <rafl>	 o/
+[17:25:30]  <rafl>	 hope we figure out what's wrong with the initramfs soon so we can try again before upgrading becomes urgent
+[17:28:41]  <rafl>	 got it, i think
+[17:28:46]  <rafl>	 https://gist.github.com/rafl/ac28fec130afbf969ceb
+[17:29:08]  <rafl>	 the way activate_vg is implemented, it's not gonna do anything useful with a block device uuid
+[17:29:41]  <rafl>	 so reverting that grub configuration change should do the trick
+[17:29:55]  <rafl>	 just gotta figure out what caused the generated grub.cfg to change
+[17:30:08]  <rafl>	 gonna do that over the weekend, i think. do feel free to beat me to it :)
+[17:31:02]  <oalders>	 rafl: thanks for doing this. i have no clue about this stuff
+[17:36:31]  <rwstauner>	 ralf+++++
+[17:51:07]  <rafl>	 http://gist.github.com/b01aa952a6b9aa6da44b # in case you guys gotta restart that machine before i got things back to normal
+[18:00:19]  <oalders>	 thanks. let's hope it doesn't come to that :)
+````
