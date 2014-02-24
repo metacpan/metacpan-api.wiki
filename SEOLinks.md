@@ -1,5 +1,9 @@
 We want people to find MetaCPAN, so we need SEO, which includes links
 
+### FIRST
+
+Documentation about links would be good, esp with regard to the recent (Feb 2014) canonical URLs
+
 ### Help needed
 
 * FreeBSD ports team
