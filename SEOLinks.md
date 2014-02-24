@@ -7,6 +7,9 @@ Documentation about links would be good, esp with regard to the recent (Feb 2014
 ### Help needed
 
 * FreeBSD ports team
+* http://www.thegestalt.org/simon/perl/wholecpan.html
+* cpantesters.org (need to talk to barbie)
+
 
 ### Being worked on
 
