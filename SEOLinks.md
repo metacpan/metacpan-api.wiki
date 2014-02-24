@@ -4,6 +4,10 @@ We want people to find MetaCPAN, so we need SEO, which includes links
 
 * FreeBSD ports team
 
+### Being worked on
+
+* www.cpan.org - ranguard
+
 ### Done
 
 * Debian perl packagers
