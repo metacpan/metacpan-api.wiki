@@ -104,4 +104,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 * Host [github-meets-cpan](http://github.com/plu/github-meets-cpan).  Low traffic.
 * Help [Make CPAN better](/CPAN-API/metacpan-web/issues/1108)
-* [SEOLinks] - What we'd like to get switched over to help people find MetaCPAN in the first place
+* [SEOLinks](SEOLinks) - What we'd like to get switched over to help people find MetaCPAN in the first place
