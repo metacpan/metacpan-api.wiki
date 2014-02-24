@@ -99,6 +99,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [prereq diff](/CPAN-API/metacpan-web/issues/995)
  * Show CPANTS score (percentage) next to the CPANTS link in left sidebar - small
  * in the page https://metacpan.org/release/RJBS/perl-5.18.0 , the "Go to version" select box in the left sidebar lists numerified entries like "5.018001 DEV (RJBS on 2013-08-04)". change this to display the full version number string, such as "perl-5.18.1-RC2 DEV (RJBS on 2013-08-04)" please.
+ * indicate whether the distribution is marked as needing help (comaint held by the PAUSE id NEEDHELP, ADOPTME or HANDOFF)
 
 ## Misc
 
