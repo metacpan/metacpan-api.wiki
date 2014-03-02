@@ -135,6 +135,14 @@ watcher
 
 ### Where are backups stored
 
+````
+[22:03:08]  <mo>	 [20:12:26] sudo -i -u metacpan # become metacpan user
+[22:03:08]  <mo>	 [20:12:32] we don't have root on that box
+...
+[22:03:09]  <mo>	 [20:26:53] $ mount /mnt/backup
+[22:03:09]  <mo>	 [20:27:22] and backups are in /home/metacpan/api.metacpan.org/var/backup
+[22:03:09]  <mo>	 [20:27:33] run bin/metacpan backup to restore
+````
 ## SSL certificates
 
 Certificates are currently minted by [StartSSL]() using their free Class
