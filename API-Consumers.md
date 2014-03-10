@@ -89,3 +89,8 @@ The general search autocomplete endpoint is also used directly by browsers from 
 3. contact URL: Andreas König https://metacpan.org/author/ANDK
 4. UserAgent: analysis.cpantesters.org/$VERSION
 
+## perlmodules.net
+1. app name: It's a web site
+2. URL: not yet live
+3. contact URL: [Alexander Karelas](http://www.karjala.org/)
+4. UserAgent: perlmodules.net 0.1
