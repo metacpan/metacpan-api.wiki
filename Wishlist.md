@@ -88,10 +88,12 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * ["Ignore Whitespace" switch in diff view](/CPAN-API/metacpan-web/issues/813) - small
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - http://perlybook.org/
  * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
+   * Here's a [mock-up](http://buzzword.org.uk/2014/credits-stuff/MooseX-Types.html) for how it could look.
  * [Badges](/CPAN-API/cpan-api/issues/261)
  * [Show if abandoned](/CPAN-API/metacpan-web/issues/653)
  * [Track and report on views/downloads](/CPAN-API/metacpan-web/issues/794) - Large - maybe via fastly and streaming logs?
  * [Display primary author](/CPAN-API/metacpan-web/issues/940)
+   * Here's a [mock-up](http://buzzword.org.uk/2014/credits-stuff/MooseX-Types.html) for how it could look.
  * [Pod -> syntax highlighting hints for code blocks](/CPAN-API/metacpan-web/issues/605)
  * [provide and show status images](/CPAN-API/metacpan-web/issues/890)
  * [unhelpful =head1 NAME fix?](/CPAN-API/metacpan-web/issues/885)
