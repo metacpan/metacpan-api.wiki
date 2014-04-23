@@ -41,3 +41,7 @@ Some software details:
 The bk.metacpan server does not have a public IP address. That IP address lives on the firewall, which does a NAT to a 10.0.0.0/8 address that lives on the bk.metacpan server. There is no SNAT on incoming connections though, so nginx sees the normal client IP.
 
 The firewall doesn't allow many outgoing connections. Notable exceptions are git and ssh for cloning repos. For http, https, ftp and rsync you can set `http_proxy`  and the like in your shell. The proxy lives on a host called webproxy, port 3128
+
+#### Old host
+
+The bk.metacpan.org IP address now points to the new host. The old host will remain accessible from the new one for a few more weeks, its name is mcp-1 and can be contacted via SSH.
