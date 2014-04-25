@@ -17,6 +17,7 @@ leo
 olaf
 rafl
 ```
+These users do not have root-level access, but can restart the elasticsearch and metacpan daemons via sudo. Sudo can also be used to become the metacpan or perlbrew users and work on the code or install packages. Note that new dependencies will be automatically installed by puppet, which runs `cpanm --installdeps` on the www and api directories each run.
 
 #### Server, OS and configuration details
 
