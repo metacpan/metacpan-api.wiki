@@ -89,7 +89,6 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Link to site that generates epub/pdf from pod](/CPAN-API/metacpan-web/issues/473) - http://perlybook.org/
  * [List all authors with comaint](/CPAN-API/metacpan-web/issues/739)
    * Here's a [mock-up](http://buzzword.org.uk/2014/credits-stuff/MooseX-Types.html) for how it could look.
- * [Badges](/CPAN-API/cpan-api/issues/261)
  * [Show if abandoned](/CPAN-API/metacpan-web/issues/653)
  * [Track and report on views/downloads](/CPAN-API/metacpan-web/issues/794) - Large - maybe via fastly and streaming logs?
  * [Display primary author](/CPAN-API/metacpan-web/issues/940)
