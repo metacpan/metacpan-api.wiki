@@ -6,7 +6,7 @@ You can extend the information that is available for your PAUSE ID by uploading 
    "country" : "US", // two letter country code (http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
    "city" : "Portland",
    "region" : "OR", // no convention here, common sense applies
-   "location": {lat: 12.23, lon: 8.324},
+   "location": {"lat": 12.23, "lon": 8.324},
    "profile" : [
       { 
          "id" : "79202", // stackoverflow ids are numerical
