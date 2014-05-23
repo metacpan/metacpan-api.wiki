@@ -1,3 +1,9 @@
+If you want to run MetaCPAN locally we encourage you to start with the VM:
+[Metacpan Developer VM](https://github.com/CPAN-API/metacpan-developer).
+This has Elasticsearch and many other dependencies pre-installed and ready to use.
+
+If you want to install Elasticsearch on another pc:
+
 * Check for Java with 'java -version'  If you get '-bash: java: command not found' you'll need to install it (or the open source alternative)
 * Update apt repository with 'sudo apt-get update'
 * Download and install (the open source alternative to) java with 'sudo apt-get install openjdk-6-jre'
