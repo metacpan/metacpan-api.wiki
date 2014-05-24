@@ -1,3 +1,7 @@
+# _NOTE_: Under Construction
+
+The contents of this page have been moved [into the repo](https://github.com/CPAN-API/cpan-api/blob/master/docs/API-docs.md) and are being reorganized [#316](https://github.com/CPAN-API/cpan-api/issues/316).
+
 # API Docs: v0
 
 For an introduction to the MetaCPAN API which requires no previous knowledge of MetaCPAN or ElasticSearch, see [the slides for "Abusing MetaCPAN for Fun and Profit"](http://www.slideshare.net/oalders/abusing-metacpan2013) or [watch the actual talk](http://www.youtube.com/watch?v=J8ymBuFlHQg).
