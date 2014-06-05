@@ -2,16 +2,18 @@
  
 ```perl
     my $results = $es->search(
-      query  => { match_all => {}, },
-      fields => [ 'file.path', 'file.author', 'file.release', 'file.date', '_source.module', 'file.distribution' ],
-      filter => {
-        and => [
-          { term => { 'file.module.authorized' => 1 } },
-          { term => { 'file.module.indexed'    => 1 } },
-          { term => { 'file.module.name'       => 'HTTP::Request::Common' } },
-        ]
+      body  => {
+        query  => { match_all => {}, },
+        fields => [ 'file.path', 'file.author', 'file.release', 'file.date', '_source.module', 'file.distribution' ],
+        filter => {
+          and => [
+            { term => { 'file.module.authorized' => 1 } },
+            { term => { 'file.module.indexed'    => 1 } },
+            { term => { 'file.module.name'       => 'HTTP::Request::Common' } },
+          ]
+        },
+        sort  => { 'file.date' => 'desc' },
       },
-      sort  => { 'file.date' => 'desc' },
       index => 'v0',
       type  => 'file',
       size  => 1024,
@@ -49,21 +51,23 @@ Sample Output Record
 
 ```perl
     my $results = $es->search(
-      query  => { match_all => {}, },
-      fields => [ 'file.path', 'file.author', 'file.release', 'file.date', '_source.module', 'file.distribution' ],
-      filter => {
-        and => [
-          { term => { 'file.module.authorized' => 1 } },
-          { term => { 'file.module.indexed'    => 1 } },
-          { term => { 'file.module.name'       => 'HTTP::Request::Common' } },
-          { not  => 
-            { terms  => {
-              'file.distribution' => [qw( libwww-perl HTTP-Message )]
-            } }
-          },
-        ]
+      body  => {
+        query  => { match_all => {}, },
+        fields => [ 'file.path', 'file.author', 'file.release', 'file.date', '_source.module', 'file.distribution' ],
+        filter => {
+          and => [
+            { term => { 'file.module.authorized' => 1 } },
+            { term => { 'file.module.indexed'    => 1 } },
+            { term => { 'file.module.name'       => 'HTTP::Request::Common' } },
+            { not  => 
+              { terms  => {
+                'file.distribution' => [qw( libwww-perl HTTP-Message )]
+              } }
+            },
+          ]
+        },
+        sort  => { 'file.date' => 'desc' },
       },
-      sort  => { 'file.date' => 'desc' },
       index => 'v0',
       type  => 'file',
       size  => 1024,
