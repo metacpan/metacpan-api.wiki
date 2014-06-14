@@ -72,9 +72,6 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [use anchor tags in Changes file for each version](/CPAN-API/metacpan-web/issues/718)
  * [Handle GNU style files vs Changlog](/CPAN-API/metacpan-web/issues/754)
 
-#### Search form
- * [Search suggestion chosen by mouse pointer placement](/CPAN-API/metacpan-web/issues/744)[and](/CPAN-API/metacpan-web/issues/993)
-
 #### Search results
  * [when a search only returns one item, just display that item](/CPAN-API/metacpan-web/issues/777)
  * [Show reverse dependency count in list](/CPAN-API/metacpan-web/issues/793) | [see also 913](/CPAN-API/metacpan-web/issues/913) | [see also 922](/CPAN-API/metacpan-web/issues/922) | [see also 764](/CPAN-API/metacpan-web/issues/764) | [see also 883](/CPAN-API/metacpan-web/issues/883)
