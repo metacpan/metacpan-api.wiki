@@ -28,14 +28,19 @@ sudo apt-get install openjdk-6-jre
 
 ## Run the test suite
 
-The test suite accesses ElasticSearch on port 9900:
+The test suite accesses ElasticSearch on port 9900.
+The developer vm should have a dedicated test instance running in the background already,
+but if you want to run it manually:
+
 ```sh
 bin/elasticsearch -f -Des.http.port=9900 -Des.cluster.name=testing
 ```
 
+Then run the test suite:
+
 ```sh
 cd /home/metacpan/api.metacpan.org
-prove -lv t/
+./bin/prove t
 ```
 
 The test suite has to pass all tests.
