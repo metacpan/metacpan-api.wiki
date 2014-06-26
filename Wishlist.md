@@ -19,7 +19,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 ## Results
 
 #### Not expected results
- * [version.pm](/CPAN-API/metacpan-web/issues/709)
+ * [FCGI has unusual setup search results show version.pm](/CPAN-API/metacpan-web/issues/709) 
 
 #### Improved results / links
  * [Flag unauthorised releases](/CPAN-API/metacpan-web/issues/706)
