@@ -94,3 +94,10 @@ The general search autocomplete endpoint is also used directly by browsers from 
 2. URL: https://www.perlmodules.net/
 3. contact URL: [Alexander Karelas](http://www.karjala.org/)
 4. UserAgent: perlmodules.net 0.1
+
+## DuckDuckGo MetaCPAN Instant Answer
+1. App name: DuckDuckGo MetaCPAN Instant Answer
+2. URL: https://duckduckgo.com/?q=cpan+catalyst 
+3. Contact URL: open@duckduckgo.com
+4. UserAgent: User's browser
+5. App Source: https://github.com/duckduckgo/zeroclickinfo-spice/blob/master/lib/DDG/Spice/MetaCPAN.pm
