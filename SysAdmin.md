@@ -43,6 +43,12 @@ Log in as the `metacpan` user (which loads perlbrew automatically), go to the ap
 
 For now prereqs can be installed manually with `sudo /home/metacpan/bin/install_modules Foo::Bar`.
 
+### How to format filesystem for metacpan.org/tmp folder
+
+That folder contains the unpacked tarballs and as such consists of millions of small files. We will run faster out of inodes than disk space. When formatting that filesystem, ensure that inode-size = block-size:
+
+  mkfs.ext4 -i 4096 /dev/mapper/$lv # assuming block size of that volume is 4k
+
 ### How to increase storage space for ElasticSearch and the CPAN mirror?
 
 The CPAN mirror and the ElasticSearch data are stored in `/var/cpan` and `/var/elasticsearch`, respectively. Those are filesystems on top of the LVM LVs `/dev/mapper/vg0-cpan` and `/dev/mapper/vg0-elasticsearch`.
