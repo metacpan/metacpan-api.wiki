@@ -47,7 +47,7 @@ For now prereqs can be installed manually with `sudo /home/metacpan/bin/install_
 
 That folder contains the unpacked tarballs and as such consists of millions of small files. We will run faster out of inodes than disk space. When formatting that filesystem, ensure that inode-size = block-size:
 
-  mkfs.ext4 -i 4096 /dev/mapper/$lv # assuming block size of that volume is 4k
+    mkfs.ext4 -i 4096 /dev/mapper/$lv # assuming block size of that volume is 4k
 
 ### How to increase storage space for ElasticSearch and the CPAN mirror?
 
