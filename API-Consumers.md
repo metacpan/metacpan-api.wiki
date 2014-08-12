@@ -101,3 +101,9 @@ The general search autocomplete endpoint is also used directly by browsers from 
 3. Contact URL: open@duckduckgo.com
 4. UserAgent: User's browser
 5. App Source: https://github.com/duckduckgo/zeroclickinfo-spice/blob/master/lib/DDG/Spice/MetaCPAN.pm
+
+## rmpcpan
+1. App name: rpmcpan
+2. URL: None.
+3. Contact: @theory
+4. UserAgent: rpmcpan/1.0
