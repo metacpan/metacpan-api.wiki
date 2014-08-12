@@ -105,5 +105,5 @@ The general search autocomplete endpoint is also used directly by browsers from 
 ## rmpcpan
 1. App name: rpmcpan
 2. URL: None.
-3. Contact: @theory
+3. Contact: [@theory](/theory/)
 4. UserAgent: rpmcpan/1.0
