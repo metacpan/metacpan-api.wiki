@@ -13,7 +13,7 @@ bin/elasticsearch
 If you are unable to access [[http://localhost:9200]] (give it a few seconds) you should kill the elasticsearch process and run it in foreground to see the debug output
 
 ```sh
-bin/elasticsearch -f
+sudo bin/elasticsearch -f
 ```
 
 If you get a "Can't start up: not enough memory" error when trying to start ElasticSearch, you likely need to update your JRE.  On Ubuntu:
@@ -33,7 +33,7 @@ The developer vm should have a dedicated test instance running in the background
 but if you want to run it manually:
 
 ```sh
-bin/elasticsearch -f -Des.http.port=9900 -Des.cluster.name=testing
+sudo bin/elasticsearch -f -Des.http.port=9900 -Des.cluster.name=testing
 ```
 
 Then run the test suite:
