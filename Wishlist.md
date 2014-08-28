@@ -104,3 +104,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 * Host [github-meets-cpan](http://github.com/plu/github-meets-cpan).  Low traffic.
 * Help [Make CPAN better](/CPAN-API/metacpan-web/issues/1108)
 * [SEOLinks](SEOLinks) - What we'd like to get switched over to help people find MetaCPAN in the first place
+* Prominent button to [Create your own CPAN module] - could link to other information, tips to get started, how to use PAUSE.   Basically lots of people browse, give an obvious entry point to get tips, or learn how to create and upload a module.
