@@ -50,31 +50,12 @@ On all machines run..
 
 ## Network/high level issues
 
-
-
-### ByteMark mirror
-
-- IPv4: 46.43.35.68
-- IPv6: 2001:41c8:10:1044::/64
-- rDNS: bm-n1.metacpan.org
-- Serial Console: `dhshell@bm-n1.dhadmin.bytemark.co.uk`
-  SSH key is stored on the server under `/root`
-  See http://www.bytemark.co.uk/consoleshell for more information.
-
-Specs:
-- Intel 5504@2.0GHz
-- 36G RAM
-- 4x300GB 15k RPM SAS
-
 ### What is the procedure if the server is unreachable?
 
 #### ByteMark
 
 https://github.com/CPAN-API/metacpan-credentials/blob/master/hosting/bytemark.md
-
-### Where are log files stored?
-
-ElasticSearch logs can be found in /opt/elasticsearch-0.20.2/logs
+(access limited)
 
 ### Where are system monitoring reports stored?
 
