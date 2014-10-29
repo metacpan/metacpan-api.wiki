@@ -1,5 +1,10 @@
 # SysAdmin FAQ
 
+## Network infrastructure
+
+https://github.com/CPAN-API/network-infrastructure
+* Includes disk setup / expansion instructions
+
 ## Manual maintenance issues
 
 ### How to reindex a missing module?
@@ -28,73 +33,24 @@ The above syntax will force the status bit to "latest", which we need to do manu
 The following services are set up:
 
 ````
-metacpan-www
-metacpan-api
-metacpan-rrr
+starman_metacpan-api
+starman_metacpan-web
 metacpan-watcher
-elasticsearch
+rrrclient-metacpan
+elasticsearch-es-01
 ````
 
 Each of those services can be restarted by calling `service $name restart` (as superuser).
 
-### How to deploy a new version of MetaCPAN-API and MetaCPAN-Web?
+### How to deploy a new version of ANYTHING?
 
-Log in as the `metacpan` user (which loads perlbrew automatically), go to the appropriate folder (~/metacpan.org or ~/api.metacpan.org), pull from github and restart the service as root (`rcmetacpan-ww restart` or `rcmetacpan-api restart`).
+On all machines run..
 
-For now prereqs can be installed manually with `sudo /home/metacpan/bin/install_modules Foo::Bar`.
-
-### How to format filesystem for metacpan.org/tmp folder
-
-That folder contains the unpacked tarballs and as such consists of millions of small files. We will run faster out of inodes than disk space. When formatting that filesystem, ensure that inode-size = block-size:
-
-    mkfs.ext4 -i 4096 /dev/mapper/$lv # assuming block size of that volume is 4k
-
-### How to increase storage space for ElasticSearch and the CPAN mirror?
-
-The CPAN mirror and the ElasticSearch data are stored in `/var/cpan` and `/var/elasticsearch`, respectively. Those are filesystems on top of the LVM LVs `/dev/mapper/vg0-cpan` and `/dev/mapper/vg0-elasticsearch`.
-
-To increase the space available on one of them, change the following example, which adds an additional 100 MB for the CPAN mirror. There's no need to unmount anything.
-
-````
-# Show current usage (and what is free, see note below)
-pvscan
-# Grow the LVM volume
-lvextend -L +100M /dev/mapper/vg0-cpan
-# Extend the filesystem to the fit the new LV size
-resize2fs /dev/mapper/vg0-cpan
-````
-
-Do **NOT** allocate all the unused space to logical volumes. We need some free space to use by LVM snapshots during the backup process. We haven't actually checked how much spare space we need for that, so let's play it safe and say that *at least* 1.5 GiB should be left alone.
-
-## Need to clean out /var/tmp/metacpan/ ?
-
-`````
-find /var/tmp/metacpan/source/ -maxdepth 2 -type d -mtime +215 | head -5000 | xargs sudo rm -rf
-`````
-This doesn't solve it as such - but cleans up files that haven't been modified/extracted in a long while
+`sudo /etc/puppet/run.sh`.
 
 ## Network/high level issues
 
-### Managing DNS
 
-We are currently sponsored by Dyn with a DynECT Managed DNS Lite account.
-
-URL: https://manage.dynect.net
-
-When delegating your domain names, please use the following nameservers:
-
-ns1.p24.dynect.net
-
-ns2.p24.dynect.net
-
-ns3.p24.dynect.net
-
-ns4.p24.dynect.net
-
-The best place to get started is look at the DynECT Managed DNS Lite User Manual located at:
-https://manage.dynect.net/help
-
-Our contact at Dyn is Chris Gonyea <cgonyea@dyn.com>.  Also, alh in #metacpan works for Dyn and can help with technical issues.
 
 ### ByteMark mirror
 
@@ -114,11 +70,7 @@ Specs:
 
 #### ByteMark
 
-We should be able to fix most stuff because we have console access (see above)
-
-#### Booking.com
-
-Contact the booking staff either by email (ams6@booking.com) or in emergencies by phone (+31207153409). Most problems are better solved on IRC. Our contact on irc.perl.org is `Seveas`.
+https://github.com/CPAN-API/metacpan-credentials/blob/master/hosting/bytemark.md
 
 ### Where are log files stored?
 
@@ -132,12 +84,6 @@ The ElasticSearch status can be queried from within the box:
 
     $ curl localhost:9200/_cluster/health/cpan_v1?level=shards
 
-http://munin.bm-n2.metacpan.org/metacpan.org/bm-n2.metacpan.org/
-http://nagios.omega.pqpq.de/
-
-web
-api
-watcher
 
 ### Where are backups stored
 
