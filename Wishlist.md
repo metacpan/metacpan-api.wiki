@@ -25,6 +25,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Flag unauthorised releases](/CPAN-API/metacpan-web/issues/706)
  * [Orphan dists get presented with a wrong / confusing link](/CPAN-API/metacpan-web/issues/707)
  * [Wrong previous versions and not found links](/CPAN-API/metacpan-web/issues/982)
+ * [Find license / abstract even when not in META](/CPAN-API/cpan-api/issues/328)
 
 #### RSS / Subscription
  * [Add changes to RSS](/CPAN-API/metacpan-web/issues/989)
