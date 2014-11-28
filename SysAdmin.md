@@ -122,20 +122,6 @@ SSL with a grep like:
 
 Good for api.metacpan.org and metacpan.org.  Only used by api.  Minted by trs.
 
-#### cpan.metacpan.org
-
-Good for cpan.metacpan.org and metacpan.org.  Used by both DNS names.
-Minted by trs.
-
-#### metacpan.org
-
-Copy of cpan.metacpan.org files.  See above.
-
-#### www.metacpan.org
-
-Good for www.metacpan.org and metacpan.org.  Only used by www. before
-redirection.  Minted by Olaf.
-
 ### Renewing certificates
 
 Renewing the certs from StartSSL requires:
