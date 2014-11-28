@@ -90,8 +90,7 @@ new one.
 
 ### Where are certs stored?
 
-Certificates are stored in `/etc/puppet/private/bm-n2/ssl/<dns-name>`.
-Each DNS name directory contains:
+https://github.com/CPAN-API/metacpan-conf-private/tree/master/ssl/metacpan-api
 
 * server.key - Copy of the 2048-bit RSA private key
 * server.csr - Certificate Signing Request sent to StartSSL
@@ -112,15 +111,15 @@ replace easily if overwritten during a botched update.
 
 ### Current certificates
 
-Only four vhosts currently use SSL.  You can check which vhosts expect
-SSL with a grep like:
+If you have access.. see: https://github.com/CPAN-API/metacpan-conf-private
 
-    cd /etc/puppet
-    git grep -P '(nginx::vhost|ssl)' modules/metacpan/manifests/web
+Only api.metacpan.org needs a public certificate, as the rest use
+the Fastly SSL certificates for the public, and self signed certs for
+Fastly to talk to.
 
 #### api.metacpan.org
 
-Good for api.metacpan.org and metacpan.org.  Only used by api.  Minted by trs.
+Good for api.metacpan.org - Only used by api.  Minted by trs.
 
 ### Renewing certificates
 
