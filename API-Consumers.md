@@ -107,3 +107,9 @@ The general search autocomplete endpoint is also used directly by browsers from 
 2. URL: https://github.com/iovation/rpmcpan
 3. Contact: [@theory](/theory/)
 4. UserAgent: rpmcpan/1.0
+
+## Mojolicious Plugin Matrix
+1. App name: Mojolicious Plugin Matrix
+2. App URL: http://mojo.perl-services.de
+3. Contact: Renee Baecker, http://perl-services.de/kontakt.cgi
+4. Mojolicious Matrix Plugin (mojo.perl-services.de)/0.03
