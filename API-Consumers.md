@@ -119,3 +119,9 @@ The general search autocomplete endpoint is also used directly by browsers from 
 2. App URL: https://github.com/skarfacegc/CPANDash
 3. Contact: https://github.com/skarfacegc/
 4. UserAgent: CPANDash (assuming I setup correctly)
+
+## CPAN Once a Week, Every Week
+1. App name: CPAN Once a Week
+2. App URL: http://onceaweek.cjmweb.net/
+3. Contact: Christopher J. Madsen https://metacpan.org/author/CJM
+4. UserAgent: onceaweek/1 HTTP-Tiny/$VERSION
