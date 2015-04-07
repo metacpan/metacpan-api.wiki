@@ -48,6 +48,12 @@ On all machines run..
 
 `sudo /etc/puppet/run.sh`.
 
+### How to put new mappings
+
+As `metacpan` user:
+
+`sh /home/metacpan/bin/metacpan-api-carton-exec bin/metacpan mapping`
+
 ## Network/high level issues
 
 ### What is the procedure if the server is unreachable?
