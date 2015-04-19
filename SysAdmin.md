@@ -162,3 +162,11 @@ Renewing the certs from StartSSL requires:
 ````
 sudo awk '{print $1}' /var/log/nginx/metacpan-api/access.log | sort | uniq -c | sort -nr | less
 ````
+
+### Finding High Volume UserAgents hitting the Search Site
+
+There's no point in searching for IPs, as they'll all point back to Fastly.
+
+````
+sudo awk -F"\"" '{print $6}' /var/log/nginx/metacpan-web/access.log | sort | uniq -dc | sort -nr | head -20
+````
