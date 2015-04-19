@@ -157,3 +157,8 @@ Renewing the certs from StartSSL requires:
     sudo git add -A
     sudo git commit --author='Your Name <you@example.com>'
 ````
+
+### Finding High Volume IPs Hitting the API
+````
+sudo awk '{print $1}' /var/log/nginx/metacpan-api/access.log | sort | uniq -c | sort -nr | less
+````
