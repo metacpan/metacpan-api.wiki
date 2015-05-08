@@ -125,3 +125,7 @@ The general search autocomplete endpoint is also used directly by browsers from 
 2. App URL: http://onceaweek.cjmweb.net/
 3. Contact: Christopher J. Madsen https://metacpan.org/author/CJM
 4. UserAgent: onceaweek/1 HTTP-Tiny/$VERSION
+
+## Perl Maven's view
+1. App URL: http://cpan.perlmaven.com/
+2. Contact Gabor Szabo https://metacpan.org/author/SZABGAB
