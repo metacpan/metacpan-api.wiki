@@ -48,6 +48,20 @@ On all machines run..
 
 `sudo /etc/puppet/run.sh`.
 
+### How to clear the fastly cache for metacpan-web
+
+Specific 'keys' ( as set in the code with `add_surrogate_key()` )
+```sh
+cd ~/metacpan-web
+metacpan-web-carton-exec bin/purge.pl --key homepage --key about
+```
+
+The entire site ( e.g. if JS or css is updated and affects every page )
+```sh
+cd ~/metacpan-web
+metacpan-web-carton-exec bin/purge.pl --all
+```
+
 ### How to put new mappings
 
 As `metacpan` user:
