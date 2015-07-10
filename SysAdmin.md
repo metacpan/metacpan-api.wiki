@@ -10,7 +10,7 @@ https://github.com/CPAN-API/network-infrastructure
 ### How to reindex a missing module?
 ````
 cd api.metacpan.org
-bin/metacpan release http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-API-0.33.tar.gz --latest
+sudo -u metacpan /home/metacpan/bin/metacpan-api-carton-exec bin/metacpan http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-API-0.33.tar.gz --latest
 ````
 
 ### How to index all unindexed dists uploaded over the last 24 hours?
