@@ -73,6 +73,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
  * [use anchor tags in Changes file for each version](/CPAN-API/metacpan-web/issues/718)
  * [Handle GNU style files vs Changlog](/CPAN-API/metacpan-web/issues/754)
+ * [BLOG feed](/CPAN-API/metacpan-web/issues/1555) - more than just changes (should be discussed with #toolchain)
 
 #### Search results
  * [when a search only returns one item, just display that item](/CPAN-API/metacpan-web/issues/777)
