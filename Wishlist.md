@@ -105,7 +105,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 ## Misc
 
 
-
+* Add a `/repository/<dist name>` to [redirect to the current repo for an dist](/CPAN-API/metacpan-web/issues/1512)
 - [x] Host [github-meets-cpan](http://github.com/plu/github-meets-cpan).  Low traffic.
 * Help [Make CPAN better](/CPAN-API/metacpan-web/issues/1108)
 * [SEOLinks](SEOLinks) - What we'd like to get switched over to help people find MetaCPAN in the first place
