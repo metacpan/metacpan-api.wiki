@@ -58,8 +58,7 @@ metacpan-web-carton-exec bin/purge.pl --key homepage --key about
 
 The entire site ( e.g. if JS or css is updated and affects every page )
 ```sh
-cd ~/metacpan-web
-metacpan-web-carton-exec bin/purge.pl --all
+sh /home/metacpan/bin/metacpan-web-carton-exec bin/purge.pl --all
 ```
 
 ### How to put new mappings
