@@ -1,1 +1,1 @@
-The contents of this page have been moved [into the repo](https://github.com/CPAN-API/cpan-api/blob/master/docs/API-docs.md)
+The API documentation is pat of the [repository](https://github.com/CPAN-API/cpan-api/blob/master/docs/API-docs.md)
