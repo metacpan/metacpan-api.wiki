@@ -1,4 +1,4 @@
-If you have developed an application which uses the MetaCPAN API, please add your app to the list below. Please include:
+If you have developed an application which uses the MetaCPAN API, please email your app details to noc@metacpan.org. Please include:
 
 1. Your app name
 2. An URL for your app (if there is one)
