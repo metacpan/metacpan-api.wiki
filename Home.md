@@ -18,9 +18,7 @@ We're just in the very early stages, but if you want to play with it, check out 
 
 [[How to Upload Author Meta Data]]
 
-## Roadmap
-
-[[2014 Roadmap|roadmap]]
+## Tagging
 
 Please contribute to the spec on [[tagging]].
 
