@@ -10,7 +10,7 @@ https://github.com/CPAN-API/network-infrastructure
 ### How to reindex a missing module?
 ````
 cd api.metacpan.org
-sudo -u metacpan /home/metacpan/bin/metacpan-api-carton-exec bin/metacpan http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-API-0.33.tar.gz --latest
+sudo -u metacpan /home/metacpan/bin/metacpan-api-carton-exec bin/metacpan release --latest http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-API-0.33.tar.gz 
 ````
 
 Or, just use [this shell script](https://github.com/CPAN-API/metacpan-sysadmin/blob/master/bin/api/reindex.sh)
