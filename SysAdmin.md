@@ -30,7 +30,7 @@ bin/metacpan release --status latest http://cpan.metacpan.org/authors/id/R/RJ/RJ
 
 Or use [this shell script](https://github.com/CPAN-API/metacpan-sysadmin/blob/master/bin/api/reindex-perl.sh)
 
-The above syntax will force the status bit to "latest", which we need to do manually only for new, latest Perl releases. Make sure you reindex the predecessor as well.
+The above syntax will force the status bit to "latest", which we need to do manually only for new, latest Perl releases. It also reindexes the predecessor so that we don't have two Perl releases with the status of "latest".
 
 ### Restarting services
 
