@@ -57,7 +57,7 @@ On all machines run..
 Specific 'keys' ( as set in the code with `$c->add_surrogate_key()` )
 ```sh
 cd ~/metacpan-web
-metacpan-web-carton-exec bin/purge.pl --key homepage --key about
+sh /home/metacpan/bin/metacpan-web-carton-exec bin/purge.pl --key homepage --key about
 ```
 
 The entire site ( e.g. if JS or css is updated and affects every page )
