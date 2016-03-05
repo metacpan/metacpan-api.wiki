@@ -46,6 +46,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * Links to favs
  * Other meta info
  * [Users who have X profile, e.g. twitter](/CPAN-API/metacpan-web/issues/1099)
+ * [Filter favs](https://github.com/CPAN-API/metacpan-web/issues/1408)
 
 ## Author
  * [Show releases superceded by newer releases of other authors](/CPAN-API/metacpan-web/issues/458) 
