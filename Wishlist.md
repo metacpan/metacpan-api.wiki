@@ -62,6 +62,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Mobile / print friendly UI](/CPAN-API/metacpan-web/issues/748)
  * [Rating UI](/CPAN-API/metacpan-web/issues/542)
  * [Font too small](/CPAN-API/metacpan-web/issues/997)
+ * [Link to changes](/CPAN-API/metacpan-web/issues/1511)
 
 #### Profile
  * [No warning about leaving page profile page with unsaved edits](/CPAN-API/metacpan-web/issues/804)
