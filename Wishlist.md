@@ -105,6 +105,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * indicate whether the distribution is marked as needing help (comaint held by the PAUSE id NEEDHELP, ADOPTME or HANDOFF)
 * Show minimum required perl version for a module/distribution somewhere, if it is retrievable, so that one can see it without looking at the source. (If you are like me you will look at the source anyway sooner or later, but still! :-)
  * [Reverse dependency count](https://github.com/CPAN-API/metacpan-web/issues/1496)
+ * Provide OS and package information if the distribution is packaged ([Linux](/CPAN-API/cpan-api/issues/154), [Debian](/CPAN-API/metacpan-web/issues/919), [ActiveState](/CPAN-API/metacpan-web/issues/391), RedHat, etc).
  
 ## Misc
 
