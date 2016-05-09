@@ -24,7 +24,7 @@ We will continue to run https://api.metacpan.org/ (v0) until the end of 2016 (at
 
 ### Announcing
 
-1. Email all registered clients that use the API
+1. Email all [registered clients](https://github.com/CPAN-API/cpan-api/wiki/API-Consumers) that use the API
 2. News story on https://metacpan.org/ and message on homepage
 3. Tweet / blog / IRC announce / ask PerlWeekly to write story
 
