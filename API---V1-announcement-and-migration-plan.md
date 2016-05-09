@@ -1,3 +1,5 @@
+# DRAFT!
+
 # API V1 - announcement and migration plan
 
 We are pleased to announce a new version of the MetaCPAN API.. v1..
