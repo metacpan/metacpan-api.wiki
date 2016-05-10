@@ -9,7 +9,6 @@ https://github.com/CPAN-API/network-infrastructure
 
 ### How to reindex a missing module?
 ````
-cd api.metacpan.org
 sudo -u metacpan /home/metacpan/bin/metacpan-api-carton-exec bin/metacpan release --latest http://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/MetaCPAN-API-0.33.tar.gz 
 ````
 
@@ -56,7 +55,6 @@ On all machines run..
 
 Specific 'keys' ( as set in the code with `$c->add_surrogate_key()` )
 ```sh
-cd ~/metacpan-web
 sh /home/metacpan/bin/metacpan-web-carton-exec bin/purge.pl --key homepage --key about
 ```
 
