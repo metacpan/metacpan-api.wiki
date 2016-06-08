@@ -1,1 +1,1 @@
-The API documentation is pat of the [repository](https://github.com/CPAN-API/cpan-api/blob/master/docs/API-docs.md)
+The API documentation is part of the [repository](https://github.com/CPAN-API/cpan-api/blob/master/docs/API-docs.md)
