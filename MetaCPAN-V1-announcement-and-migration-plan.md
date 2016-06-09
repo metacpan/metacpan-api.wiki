@@ -36,6 +36,7 @@ We will continue to run https://api.metacpan.org/ (v0) until the end of 2016 (at
 
 #### Timeline
 
+- Ask the world to test!
 - Announce a 'stable' api v1 which will considered production ready, with the exception of user data (credentials)
 - 1 months 'testing' phase to allow clients to upgrade
 - If all ok, switch over https://metacpan.org/ to use new api, at this point all user data will be migrated so the old api will no longer have updated credentials.
