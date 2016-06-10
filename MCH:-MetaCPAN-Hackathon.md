@@ -3,3 +3,6 @@
 * Getting a unified logging system in place (Logstash/Kibana)?
 * Performance optimizations?
 * Finish Postgres replication
+
+# Possible Attendees
+* Olaf Alders
