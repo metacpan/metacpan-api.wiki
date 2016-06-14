@@ -10,3 +10,4 @@
 # Possible Attendees
 * Olaf Alders
 * Leo Lapworth (Ranguard)
+* Mickey Nasriachi
