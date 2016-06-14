@@ -19,3 +19,6 @@ https://github.com/CPAN-API/cpan-api/wiki/MetaCPAN-V1-announcement-and-migration
 
 Please open https://github.com/CPAN-API/cpan-api/issues for anything we can help with.
 
+All the best
+
+MetaCPAN Team
