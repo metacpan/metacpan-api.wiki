@@ -17,6 +17,8 @@ https://github.com/CPAN-API/cpan-api/wiki/MetaCPAN-V1-announcement-and-migration
 - Search is upgraded to Elasticsearch 2.x feature set
 - GET + Body is no longer supported (please switch to POST if needed)
 
+If possible we would encourage you to switch to using https://metacpan.org/pod/MetaCPAN::Client
+
 Please open https://github.com/CPAN-API/cpan-api/issues for anything we can help with.
 
 All the best
