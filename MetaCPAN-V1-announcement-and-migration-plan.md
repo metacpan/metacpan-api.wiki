@@ -14,7 +14,7 @@ https://v1.metacpan.org/
 
 ## API
 
-https://api-v1.metacpan.org/
+https://api-v1.metacpan.org/v1/
 
 This is backed by a 3 node version 2.3 [Elasticsearch](https://www.elastic.co/products/elasticsearch) cluster (rather than single node running ES 0.2!). It is also served through [Fastly](https://www.fastly.com/) our CDN, which will provide better world wide routing and give us the potential to cache some results.
 
@@ -23,6 +23,8 @@ This is backed by a 3 node version 2.3 [Elasticsearch](https://www.elastic.co/pr
 - GET requests with a `request body` will no longer work
 - Any features Elasticsearch 2.3 no longer supports
 - Stricter mapping matches (mostly for indexing, though this includes author.json files from PAUSE)
+- `/v1/` will be required in the path, previously it was optional
+
 
 ## Migration plan
 
