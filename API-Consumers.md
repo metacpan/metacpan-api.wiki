@@ -87,7 +87,7 @@ The general search autocomplete endpoint is also used directly by browsers from 
 ## perlmodules.net
 1. app name: PerlModules.net
 2. URL: https://www.perlmodules.net/
-3. contact URL: [Alexander Karelas](http://www.karjala.org/)
+3. contact URL: webmaster@perlmodules.net
 4. UserAgent: perlmodules.net 0.1
 
 ## DuckDuckGo MetaCPAN Instant Answer
