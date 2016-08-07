@@ -2,6 +2,9 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 
 ## Searching
 
+#### Prioritize exact matches
+ * A search for https://metacpan.org/search?q=datetime&search_type=modules should probably show DateTime as the first result.
+
 #### Searches input formats (e.g. regexes)
  * [Regex search](/CPAN-API/metacpan-web/issues/953)
  * [Regex like string](/CPAN-API/metacpan-web/issues/109)
