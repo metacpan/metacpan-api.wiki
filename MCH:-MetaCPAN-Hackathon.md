@@ -1,3 +1,5 @@
+Nov 17 - 20 @ ServerCentral in Chicago
+
 # Possible Deliverables
 * Improve search results to match expectations!
 * Login / rating problem to be fixed
