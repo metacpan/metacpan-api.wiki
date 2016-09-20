@@ -9,7 +9,8 @@ Nov 17 - 20 @ ServerCentral in Chicago
 * Performance optimizations?
 * Consider moving some of the search queries from web to api, to avoid duplication in clients, should have a separate namespace? - warnings about usage?
 
-# Possible Attendees
+# Confirmed Attendees
 * Olaf Alders
 * Leo Lapworth (Ranguard)
 * Mickey Nasriachi
+* Joel Berger
