@@ -14,3 +14,8 @@ Nov 17 - 20 @ ServerCentral in Chicago
 * Leo Lapworth (Ranguard)
 * Mickey Nasriachi
 * Joel Berger
+
+# Flight details:
+- Leo
+   - LHR->ORD BA1544, 11:50 Wed 16 Nov 2016
+   - ORD->LHR BA1543, 19:00 Sun 20 Nov 2016
