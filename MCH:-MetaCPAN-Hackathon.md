@@ -14,6 +14,7 @@ Nov 17 - 20 @ ServerCentral in Chicago
 * Leo Lapworth (Ranguard)
 * Mickey Nasriachi
 * Joel Berger
+* Thomas Sibley (trs)
 
 # Flight details:
 - Leo
@@ -26,3 +27,6 @@ Nov 17 - 20 @ ServerCentral in Chicago
    - AMS->ORD LH9154, 13:20 Tue 15 Nov 2016
    - ORD->MUC LH435, 21:35 Sun 20 Nov 2016
    - MUC->AMS LH2306, 14:40 Mon 21 Nov 2016
+- Thomas
+   - SEA ✈ ORD UA670, 19:35 Wed 16 Nov 2016
+   - ORD ✈ SEA ASA21, 19:50 Sun 20 Nov 2016
