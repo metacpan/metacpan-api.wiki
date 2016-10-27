@@ -18,7 +18,7 @@ Nov 17 - 20 @ ServerCentral in Chicago
 
 # Flight details:
 - Leo
-   - LHR->ORD BA1544, 11:50 Wed 16 Nov 2016
+   - LHR->ORD BA1544, 11:50 Wed 16 Nov 2016 (arrive 14:55 on Wed local time)
    - ORD->LHR BA1543, 19:00 Sun 20 Nov 2016
 - Olaf
    - YTZ->MDW PD397, 21:25 Wed 16 Nov 2016
