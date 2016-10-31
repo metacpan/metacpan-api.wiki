@@ -14,7 +14,7 @@ Tasks:
 
 #### Fix:
 
-Login / rating problem to be fixed
+- Login / rating problem to be fixed
 
 #### Discuss, make plans, work on:
 
