@@ -35,6 +35,8 @@ Nov 17 - 20 @ ServerCentral in Chicago
   - Tests
   - Gutting or reworking async in metacpan-web
 
+- Can we re-index to a new index without taking down the primary (for re-building from scratch)?
+
 # Confirmed Attendees
 * Olaf Alders
 * Leo Lapworth (Ranguard)
