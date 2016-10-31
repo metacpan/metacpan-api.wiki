@@ -7,7 +7,6 @@ Nov 17 - 20 @ ServerCentral in Chicago
 
 #### Switch to new ES index
 
-Tasks:
 - Review ES configuration and indexing is optimal and does not need a re-index (PRE MC::Hack)
 - Look at snapshots/backups
 - Migrate user data
