@@ -1,13 +1,42 @@
 Nov 17 - 20 @ ServerCentral in Chicago
 
 # Possible Deliverables
-* Improve search results to match expectations!
-* Login / rating problem to be fixed
-* Postgres data source (and infrastructure)
-* Gutting or reworking async in metacpan-web
-* Getting a unified logging system in place (Logstash/Kibana)?
-* Performance optimizations?
-* Consider moving some of the search queries from web to api, to avoid duplication in clients, should have a separate namespace? - warnings about usage?
+
+# Goals / ideas for the MetaCPAN Hackathon
+
+- [API Tickets](https://github.com/metacpan/metacpan-api/issues?q=is%3Aissue+is%3Aopen+label%3Ameta%3A%3Ahack)
+- [Web Tickets](https://github.com/metacpan/metacpan-web/issues?q=is%3Aissue+is%3Aopen+label%3Ameta%3A%3Ahack)
+
+### Switch to new ES index
+
+Tasks:
+- Review ES configuration and indexing is optimal and does not need a re-index (PRE MC::Hack)
+- Look at snapshots/backups
+- Migrate user data
+
+### Fix:
+
+Login / rating problem to be fixed
+
+### Discuss, make plans, work on:
+
+- Improve search results to match expectations!
+  - How do we test we are improving it?
+  - [Suboptimal searches to improve](https://github.com/metacpan/metacpan-web/issues/1231)
+- Improve `Perl` releases
+  - [Perl not returning in searches](https://github.com/metacpan/metacpan-web/issues/1752)
+  - [Perl not auto indexing](https://github.com/metacpan/metacpan-api/issues/362)
+
+- Unified logging system in place (Logstash/Kibana - ES 5 on a BM box)?
+
+- Postgres data source (and infrastructure)
+
+- Cleaning up code...
+  - Move some search queries from web to api..
+    So avoiding duplication in clients... should have a separate namespace? - warnings about usage?...
+  - Documentation
+  - Tests
+  - Gutting or reworking async in metacpan-web
 
 # Confirmed Attendees
 * Olaf Alders
