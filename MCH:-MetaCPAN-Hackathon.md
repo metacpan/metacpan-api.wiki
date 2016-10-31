@@ -1,24 +1,22 @@
 Nov 17 - 20 @ ServerCentral in Chicago
 
-# Possible Deliverables
-
-# Goals / ideas for the MetaCPAN Hackathon
+# Goals / plans for the MetaCPAN Hackathon
 
 - [API Tickets](https://github.com/metacpan/metacpan-api/issues?q=is%3Aissue+is%3Aopen+label%3Ameta%3A%3Ahack)
 - [Web Tickets](https://github.com/metacpan/metacpan-web/issues?q=is%3Aissue+is%3Aopen+label%3Ameta%3A%3Ahack)
 
-### Switch to new ES index
+#### Switch to new ES index
 
 Tasks:
 - Review ES configuration and indexing is optimal and does not need a re-index (PRE MC::Hack)
 - Look at snapshots/backups
 - Migrate user data
 
-### Fix:
+#### Fix:
 
 Login / rating problem to be fixed
 
-### Discuss, make plans, work on:
+#### Discuss, make plans, work on:
 
 - Improve search results to match expectations!
   - How do we test we are improving it?
