@@ -37,6 +37,10 @@ Nov 17 - 20 @ ServerCentral in Chicago
 
 - Can we re-index to a new index without taking down the primary (for re-building from scratch)?
 
+- How does/could full reindex/rebuilding of data preserve the point-in-time "was this release authorized?" values?  
+  - Currently seems to only check the current 02packages + 06perms.
+  - May be performance hit since it needs looking up for all ~300k releases, but it seems important to get right if MetaCPAN's API is to be used by CPAN clients.
+
 # Confirmed Attendees
 * Olaf Alders
 * Leo Lapworth (Ranguard)
