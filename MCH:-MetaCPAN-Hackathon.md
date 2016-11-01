@@ -27,6 +27,8 @@ Nov 17 - 20 @ ServerCentral in Chicago
 
 - Unified logging system in place (Logstash/Kibana - ES 5 on a BM box)?
 
+- ES backup / restore / reindex processes we should have documented
+
 - Postgres data source (and infrastructure)
 
 - Cleaning up code...
