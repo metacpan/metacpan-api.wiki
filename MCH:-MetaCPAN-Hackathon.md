@@ -14,6 +14,7 @@ Nov 17 - 20 @ ServerCentral in Chicago
 #### Fix:
 
 - Login / rating problem to be fixed
+- Counting of feature requests/roadmap as "issues" (perhaps via whitelist tags etc)
 
 #### Discuss, make plans, work on:
 
