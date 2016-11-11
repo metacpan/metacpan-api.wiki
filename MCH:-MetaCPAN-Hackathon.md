@@ -1,5 +1,7 @@
 Nov 17 - 20 @ ServerCentral in Chicago
 
+- [Apartments](http://www.booking.com/directions.en-us.html?hotel_id=1683473)
+
 # Goals / plans for the MetaCPAN Hackathon
 
 - [API Tickets](https://github.com/metacpan/metacpan-api/issues?q=is%3Aissue+is%3Aopen+label%3Ameta%3A%3Ahack)
