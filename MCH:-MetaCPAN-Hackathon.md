@@ -1,6 +1,6 @@
 Nov 17 - 20 @ ServerCentral in Chicago
 
-- [Apartments 402 and 408, 1540 W Fullerton Ave, Chicago](http://www.booking.com/directions.en-us.html?hotel_id=1683473) [Street view](https://www.google.co.uk/maps/place/1540+W+Fullerton+Ave,+Chicago,+IL+60614,+USA/@41.9251541,-87.6673284,3a,75y,347.87h,96.9t/data=!3m7!1e1!3m5!1s5DDSjhdIiuwamddQrwPq9Q!2e0!6s%2F%2Fgeo0.ggpht.com%2Fcbk%3Fpanoid%3D5DDSjhdIiuwamddQrwPq9Q%26output%3Dthumbnail%26cb_client%3Dmaps_sv.tactile.gps%26thumb%3D2%26w%3D203%26h%3D100%26yaw%3D24.113106%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656!4m5!3m4!1s0x880fd2e551e19067:0xe1561325679bf4e3!8m2!3d41.9253631!4d-87.667363)
+- [Apartments 402 and 408, 1540 W Fullerton Ave, Chicago](http://www.booking.com/directions.en-us.html?hotel_id=1683473)  | [Street view](https://www.google.co.uk/maps/place/1540+W+Fullerton+Ave,+Chicago,+IL+60614,+USA/@41.9251541,-87.6673284,3a,75y,347.87h,96.9t/data=!3m7!1e1!3m5!1s5DDSjhdIiuwamddQrwPq9Q!2e0!6s%2F%2Fgeo0.ggpht.com%2Fcbk%3Fpanoid%3D5DDSjhdIiuwamddQrwPq9Q%26output%3Dthumbnail%26cb_client%3Dmaps_sv.tactile.gps%26thumb%3D2%26w%3D203%26h%3D100%26yaw%3D24.113106%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656!4m5!3m4!1s0x880fd2e551e19067:0xe1561325679bf4e3!8m2!3d41.9253631!4d-87.667363)
 
 # Goals / plans for the MetaCPAN Hackathon
 
