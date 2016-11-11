@@ -1,6 +1,6 @@
 Nov 17 - 20 @ ServerCentral in Chicago
 
-- [Apartments](http://www.booking.com/directions.en-us.html?hotel_id=1683473)
+- [Apartments 402 and 408](http://www.booking.com/directions.en-us.html?hotel_id=1683473)
 
 # Goals / plans for the MetaCPAN Hackathon
 
