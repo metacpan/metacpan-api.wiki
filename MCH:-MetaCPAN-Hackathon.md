@@ -4,6 +4,8 @@ Nov 17 - 20 @ ServerCentral in Chicago
 - Check in: November 16, 2016  from 4:00 PM
 - Check out: November 20, 2016  11:00 AM
 
+- Dinner Wednesday - http://pequodspizza.com/chicago/ | [map](https://www.google.com/maps/place/2207+N+Clybourn+Ave,+Chicago,+IL+60614/@41.9239137,-87.6674701,17z/data=!4m5!3m4!1s0x880fd2e43fdc337f:0x25a52a204b03fa40!8m2!3d41.921931!4d-87.6643075?hl=en)
+
 # Goals / plans for the MetaCPAN Hackathon
 
 - [API Tickets](https://github.com/metacpan/metacpan-api/issues?q=is%3Aissue+is%3Aopen+label%3Ameta%3A%3Ahack)
