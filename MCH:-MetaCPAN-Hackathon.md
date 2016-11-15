@@ -75,7 +75,7 @@ Nov 17 - 20 @ ServerCentral in Chicago
    - SEA ✈ ORD UA670, 19:35 Wed 16 Nov 2016
    - ORD ✈ SEA ASA21, 19:50 Sun 20 Nov 2016
 - Graham
-   - BWI->ORD NK369, 18:57 Thu 10 Nov 2016
+   - BWI->ORD NK369, 18:57 Thu 10 Nov 2016 (arrived already!)
    - ORD->BWI NK992, 20:27 Sun 20 Nov 2016
 - Brad
    - OAK ✈ MDW SW2167, 21:05 Wed 16 Nov 2016
