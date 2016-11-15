@@ -62,13 +62,13 @@ Nov 17 - 20 @ ServerCentral in Chicago
 
 # Flight details:
 - Leo
-   - LHR->ORD BA1544, 11:50 Wed 16 Nov 2016 (arrive 14:55 on Wed local time)
+   - LHR->ORD BA1544, 11:50 Wed 16 Nov 2016 (arriving Wed, get to apartment 4ish local time)
    - ORD->LHR BA1543, 19:00 Sun 20 Nov 2016
 - Olaf
-   - YTZ ✈ MDW PD397, 21:25 Wed 16 Nov 2016
+   - YTZ ✈ MDW PD397, 21:25 Wed 16 Nov 2016 (arriving Wed apartment 9pm ish)
    - MDW ✈ YTZ PD394, 19:35 Sun 20 Nov 2016
 - Mickey
-   - AMS->ORD LH9154, 13:20 Tue 15 Nov 2016
+   - AMS->ORD LH9154, 13:20 Tue 15 Nov 2016  (arriving on Tuesday)
    - ORD->MUC LH435, 21:35 Sun 20 Nov 2016
    - MUC->AMS LH2306, 14:40 Mon 21 Nov 2016
 - Thomas
