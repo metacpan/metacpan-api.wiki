@@ -72,8 +72,8 @@ Nov 17 - 20 @ ServerCentral in Chicago
    - ORD->MUC LH435, 21:35 Sun 20 Nov 2016
    - MUC->AMS LH2306, 14:40 Mon 21 Nov 2016
 - Thomas
-   - SEA ✈ ORD UA670, landing 19:35 Wed 16 Nov 2016
-   - ORD ✈ SEA ASA21, landing 19:50 Sun 20 Nov 2016
+   - SEA ✈ ORD UA670, **arriving** 19:35 Wed 16 Nov 2016
+   - ORD ✈ SEA ASA21, **arriving** 19:50 Sun 20 Nov 2016
 - Graham
    - BWI->ORD NK369, 18:57 Thu 10 Nov 2016 (arrived already!)
    - ORD->BWI NK992, 20:27 Sun 20 Nov 2016
