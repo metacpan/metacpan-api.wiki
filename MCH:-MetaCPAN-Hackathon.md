@@ -78,5 +78,5 @@ Nov 17 - 20 @ ServerCentral in Chicago
    - BWI->ORD NK369, 18:57 Thu 10 Nov 2016 (arrived already!)
    - ORD->BWI NK992, 20:27 Sun 20 Nov 2016
 - Brad
-   - OAK ✈ MDW SW2167, 21:05 Wed 16 Nov 2016
+   - OAK ✈ MDW SW2167, 21:05 Wed 16 Nov 2016 (arriving Wed apartment 10pm ish)
    - MDW ✈ OAK SW2427, 08:10 Sun 20 Nov 2016
