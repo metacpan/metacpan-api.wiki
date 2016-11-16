@@ -124,3 +124,9 @@ The general search autocomplete endpoint is also used directly by browsers from 
 ## Perl Maven's view
 1. App URL: http://cpan.perlmaven.com/
 2. Contact Gabor Szabo https://metacpan.org/author/SZABGAB
+
+## CPAN Testers Matrix
+
+* App URL: http://matrix.cpantesters.org
+* Contact: Slaven Rezić https://metacpan.org/author/SREZIC
+* User Agent: LWP
