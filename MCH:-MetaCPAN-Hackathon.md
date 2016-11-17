@@ -27,7 +27,7 @@ Nov 17 - 20 @ ServerCentral in Chicago
 #### Discuss, make plans, work on:
 
 - Improve search results to match expectations!
-  - How do we test we are improving it?
+  - How do we test we are improving it? (Joel is working on this)
   - [Suboptimal searches to improve](https://github.com/metacpan/metacpan-web/issues/1231)
 - Improve `Perl` releases
   - [Perl not returning in searches](https://github.com/metacpan/metacpan-web/issues/1752)
