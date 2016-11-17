@@ -29,7 +29,7 @@ This is backed by a 3 node version 2.3 [Elasticsearch](https://www.elastic.co/pr
 
 ## Support for the old https://api.metacpan.org/v0/
 
-We are committed to running https://api.metacpan.org/ v0 until at least 2017-06-01, nearer the time we will review 
+We are committed to running https://api.metacpan.org/v0/ until at least 2017-06-01, nearer the time we will review 
 what traffic is still hitting this end point, we will then work out what (if any) provision  we need to make for the existing traffic. We expect some clients (specifically App::cpanminus) may need longer term support.
 
 NOTE: user specific data (faves etc) is only updated on the v1 end point
