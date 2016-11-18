@@ -16,9 +16,20 @@ cd /home/metacpan/metacpan-api/var/backup
 scp 2016-11-18-* leo@lw-mc-03.metacpan.org:/tmp/
 ```
 
+## Convert to correct index name
+```
+ssh leo@lw-mc-03.metacpan.org
+cd /tmp
+gunzip 2016-11-18-cpan-author.json.gz
+gunzip 2016-11-18-cpan-favorite.json.gz
+perl -pi -e 's/"_index":"cpan_v1"/"_index":"cpan"/g' 2016-11-18-cpan-author.json
+perl -pi -e 's/"_index":"cpan_v1"/"_index":"cpan"/g' 2016-11-18-cpan-favorite.json
+gzip 2016-11-18-cpan-author.json
+gzip 2016-11-18-cpan-favorite.json
+```
+
 ## Import to lw-mc-03
 ```
-ssh lw-mc-03.metacpan.org
 sudo su - metacpan
 cd ~/metacpan-api
 ~/bin/metacpan-api-carton-exec ./bin/metacpan backup --type author --restore /tmp/2016-11-18-cpan-author.json.gz
