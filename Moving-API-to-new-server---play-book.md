@@ -34,7 +34,7 @@ sudo su - metacpan
 cd ~/metacpan-api
 ~/bin/metacpan-api-carton-exec ./bin/metacpan backup --type author --restore /tmp/2016-11-18-cpan-author.json.gz
 ~/bin/metacpan-api-carton-exec ./bin/metacpan backup --type favorite --restore /tmp/2016-11-18-cpan-favorite.json.gz
-~/bin/metacpan-api-carton-exec ./bin/metacpan backup --type user --restore /tmp/2016-11-18-user.json.gz
+~/bin/metacpan-api-carton-exec ./bin/metacpan backup --index user --restore /tmp/2016-11-18-user.json.gz
 ```
 
 ## Update Github OAuth token
