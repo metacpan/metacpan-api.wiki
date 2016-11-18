@@ -39,9 +39,12 @@ cd ~/metacpan-api
 
 ## Update Github OAuth token
 
-Switch over in the config repo
+Switch over the backends
 
-## Update Fastly
+## Update Fastly backends through ( https://manage.fastly.com/ and deploy )
+
+Change backend for metacpan.org
 
 ## Update clientinfo.metacpan.org
 
+Update `JSON version info` response  ( https://manage.fastly.com/ and deploy )
