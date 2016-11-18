@@ -41,9 +41,9 @@ cd ~/metacpan-api
 
 Switch over the backends
 
-## Update Fastly backends through ( https://manage.fastly.com/ and deploy )
+## Update Fastly backends through
 
-Change backend for metacpan.org
+Change backend for metacpan.org ( https://manage.fastly.com/ and deploy )
 
 ## Update clientinfo.metacpan.org
 
