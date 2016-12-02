@@ -53,14 +53,16 @@ On all machines run..
 
 ### How to clear the fastly cache for metacpan-web
 
+From within the `metacpan-conf-private` repository:
+
 Specific 'keys' ( as set in the code with `$c->add_surrogate_key()` )
-```sh
-sh /home/metacpan/bin/metacpan-web-carton-exec bin/purge.pl --key homepage --key about
+```perl
+perl bin/purge_fastly.pl --key HOMEPAGE --key ABOUT
 ```
 
 The entire site ( e.g. if JS or css is updated and affects every page )
-```sh
-sh /home/metacpan/bin/metacpan-web-carton-exec bin/purge.pl --all
+```perl
+perl bin/purge_fastly.pl --all --service web
 ```
 
 ### How to put new mappings
