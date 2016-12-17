@@ -58,6 +58,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * Add link to CPANTS (e.g. http://cpants.cpanauthors.org/author/ETHER) and include Kwalitee ranking - small
  * [Notify the author (by E-mail/etc.) when MetaCPAN was unable to index a new release of the distribution, while mentioning the error](/CPAN-API/metacpan-web/issues/1051) 
  * CPANTester pass/fail count on each listed module (helps the author see especially on old/stable modules, helps others quickly assess trustworthiness of authors)
+ * Show IRC nickname of author on profile page
 
 ## UI
 
