@@ -26,7 +26,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Orphan dists get presented with a wrong / confusing link](/CPAN-API/metacpan-web/issues/707)
  * [Wrong previous versions and not found links](/CPAN-API/metacpan-web/issues/982)
  * [Find license / abstract even when not in META](/CPAN-API/cpan-api/issues/328)
- * [Change log parser improvement](/CPAN-API/metacpan-web/issues/1474)
+ * [Change log parser improvement](/CPAN-API/metacpan-web/issues/1474) 
 
 #### RSS / Subscription
  * [Add changes to RSS](/CPAN-API/metacpan-web/issues/989)
@@ -107,6 +107,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 * Show minimum required perl version for a module/distribution somewhere, if it is retrievable, so that one can see it without looking at the source. (If you are like me you will look at the source anyway sooner or later, but still! :-)
  * [Reverse dependency count](https://github.com/CPAN-API/metacpan-web/issues/1496)
  * Provide OS and package information if the distribution is packaged ([Linux](/CPAN-API/cpan-api/issues/154), [Debian](/CPAN-API/metacpan-web/issues/919), [ActiveState](/CPAN-API/metacpan-web/issues/391), RedHat, etc).
+ * The MD5 (or option to see it) for each distribution should be displayed, ideally close to the download link.
  
 ## Misc
 
