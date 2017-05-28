@@ -118,3 +118,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 * [SEOLinks](SEOLinks) - What we'd like to get switched over to help people find MetaCPAN in the first place
 * Prominent button to [Create your own CPAN module] - could link to other information, tips to get started, how to use PAUSE.   Basically lots of people browse, give an obvious entry point to get tips, or learn how to create and upload a module.
 * Include an upcoming Perl Events calendar on the metacpan home page as a way to encourage participation in Perl workshops and conferences.
+* Add a pod2html page similar to [search.cpan's pod2html]( http://search.cpan.org/pod2html) so people can see what their POD will look like on metacpan.
