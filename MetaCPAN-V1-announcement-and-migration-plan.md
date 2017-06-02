@@ -27,10 +27,9 @@ This is backed by a 3 node version 2.3 [Elasticsearch](https://www.elastic.co/pr
 - Stricter mapping matches (mostly for indexing, though this includes author.json files from PAUSE)
 - `/v1/` will be required in the path, previously it was optional
 
-## Support for the old https://api.metacpan.org/v0/
+## Support for the old https://api.metacpan.org/v0/ - now ended
 
-We are committed to running https://api.metacpan.org/v0/ until at least 2017-06-01, nearer the time we will review 
-what traffic is still hitting this end point, we will then work out what (if any) provision  we need to make for the existing traffic. We expect some clients (specifically App::cpanminus) may need longer term support.
+As announced in Nov 2016 we supported this old API until 2017-06-01, we have reviewed our logs and contacted as many users as possible, and also implimented a backwards compatible interface for the cpanminus client ( https://github.com/metacpan/metacpan-api-v0-shim ) which will be left running for the foreseeable future.
 
 NOTE: user specific data (faves etc) is only updated on the v1 end point
 
