@@ -2,3 +2,7 @@
 
 This page is for people who are using our API v1 directly, and means we have a way to contact
 you should something need to be announced
+
+Name | Contact Info | Notes
+---- | ------------ | -----
+MacPorts | https://www.macports.org/contact.php | check for updates in perl5 PortGroup
