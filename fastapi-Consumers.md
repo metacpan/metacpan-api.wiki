@@ -6,3 +6,4 @@ you should something need to be announced
 Name | Contact Info | Notes
 ---- | ------------ | -----
 MacPorts | https://www.macports.org/contact.php | check for updates in perl5 PortGroup
+matrix.cpantesters.org | PAUSE id SREZIC |
