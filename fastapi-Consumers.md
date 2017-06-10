@@ -7,3 +7,4 @@ Name | Contact Info | Notes
 ---- | ------------ | -----
 MacPorts | https://www.macports.org/contact.php | check for updates in perl5 PortGroup
 matrix.cpantesters.org | PAUSE id SREZIC |
+[cpm](https://github.com/skaji/cpm) | [skaji](https://github.com/skaji) | User-Agent: App::cpm/$VERSION
