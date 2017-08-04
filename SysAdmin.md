@@ -57,7 +57,7 @@ From within the `metacpan-conf-private` repository:
 
 Specific 'keys' ( as set in the code with `$c->add_surrogate_key()` )
 ```perl
-perl bin/purge_fastly.pl --key HOMEPAGE --key ABOUT
+perl bin/purge_fastly.pl --service web --key HOMEPAGE --key ABOUT
 ```
 
 The entire site ( e.g. if JS or css is updated and affects every page )
