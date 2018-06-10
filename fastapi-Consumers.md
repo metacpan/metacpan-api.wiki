@@ -11,3 +11,5 @@ matrix.cpantesters.org | PAUSE id SREZIC |
 [Versioneye](https://www.versioneye.com/)|[Robert Reiz](https://github.com/reiz)| we keep eye on license, dependency and security details
 [Black Duck by Synopsys](https://www.blackducksoftware.com/) | [bmckalla](https://github.com/bmckalla) | OpenSource licensing and security risk identification 
 [App::rs](https://github.com/057a3dd61f99517a3afea0051a49cb27994f94d/rslinux) | [Yang Bo](https://github.com/057a3dd61f99517a3afea0051a49cb27994f94d) | The first reference counting CPAN client
+[PAUSE::Permissions::MetaCPAN](https://metacpan.org/release/PAUSE-Permissions-MetaCPAN) | [skaji](https://github.com/skaji) | User-Agent: PAUSE-Permissions-MetaCPAN/VERSION
+[CPAN::Perl::Releases::MetaCPAN](https://metacpan.org/release/CPAN-Perl-Releases-MetaCPAN) | [skaji](https://github.com/skaji) | User-Agent: CPAN::Perl::Releases::MetaCPAN/VERSION
