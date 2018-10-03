@@ -13,3 +13,4 @@ matrix.cpantesters.org | PAUSE id SREZIC |
 [App::rs](https://github.com/057a3dd61f99517a3afea0051a49cb27994f94d/rslinux) | [Yang Bo](https://github.com/057a3dd61f99517a3afea0051a49cb27994f94d) | The first reference counting CPAN client
 [PAUSE::Permissions::MetaCPAN](https://metacpan.org/release/PAUSE-Permissions-MetaCPAN) | [skaji](https://github.com/skaji) | User-Agent: PAUSE-Permissions-MetaCPAN/VERSION
 [CPAN::Perl::Releases::MetaCPAN](https://metacpan.org/release/CPAN-Perl-Releases-MetaCPAN) | [skaji](https://github.com/skaji) | User-Agent: CPAN::Perl::Releases::MetaCPAN/VERSION
+[Kritika](https://kritika.io/)|[vti](https://github.com/vti)|Perl code review and CPAN dependencies security issues tracking, User-Agent: KritikaIO
