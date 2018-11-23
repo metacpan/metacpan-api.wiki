@@ -14,3 +14,4 @@ matrix.cpantesters.org | PAUSE id SREZIC |
 [PAUSE::Permissions::MetaCPAN](https://metacpan.org/release/PAUSE-Permissions-MetaCPAN) | [skaji](https://github.com/skaji) | User-Agent: PAUSE-Permissions-MetaCPAN/VERSION
 [CPAN::Perl::Releases::MetaCPAN](https://metacpan.org/release/CPAN-Perl-Releases-MetaCPAN) | [skaji](https://github.com/skaji) | User-Agent: CPAN::Perl::Releases::MetaCPAN/VERSION
 [Kritika](https://kritika.io/)|[vti](https://github.com/vti)|Perl code review and CPAN dependencies security issues tracking, User-Agent: KritikaIO
+[metacpan_api](https://crates.io/crates/metacpan_api) | [Cogitri](https://github.com/Cogitri) | A rust library used to access the metacpan.org API. Mainly used by [tmplgen](https://crates.io/crates/tmplgen)
