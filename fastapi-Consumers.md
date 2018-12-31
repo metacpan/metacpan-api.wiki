@@ -15,3 +15,4 @@ matrix.cpantesters.org | PAUSE id SREZIC |
 [CPAN::Perl::Releases::MetaCPAN](https://metacpan.org/release/CPAN-Perl-Releases-MetaCPAN) | [skaji](https://github.com/skaji) | User-Agent: CPAN::Perl::Releases::MetaCPAN/VERSION
 [Kritika](https://kritika.io/)|[vti](https://github.com/vti)|Perl code review and CPAN dependencies security issues tracking, User-Agent: KritikaIO
 [metacpan_api](https://crates.io/crates/metacpan_api) | [Cogitri](https://github.com/Cogitri) | A rust library used to access the metacpan.org API. Mainly used by [tmplgen](https://crates.io/crates/tmplgen)
+IRC perlbot | [simcop2387](https://github.com/simcop2387) | An IRC bot that handles a lot of perl related tasks in perl irc channels.  User agent of "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/537.36 (KHTML, like Gecko, really Perlbot) Chrome/45.0.2454.85 Safari/537.36"
