@@ -65,6 +65,8 @@ The entire site ( e.g. if JS or css is updated and affects every page )
 perl bin/purge_fastly.pl --all --service web
 ```
 
+Note also [these caching issues](https://github.com/metacpan/metacpan-web/issues/2144).
+
 ### How to put new mappings
 
 As `metacpan` user:
