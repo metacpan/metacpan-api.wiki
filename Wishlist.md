@@ -120,3 +120,4 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 * Include an upcoming Perl Events calendar on the metacpan home page as a way to encourage participation in Perl workshops and conferences.
 * Add a pod2html page similar to [search.cpan's pod2html]( http://search.cpan.org/pod2html) so people can see what their POD will look like on metacpan.
 * Allow to view `.html` files in dist. Like `search.cpan.org` allow [link1](http://cpansearch.perl.org/src/RURBAN/illguts-0.49/slides/s1.html), [link2](http://cpansearch.perl.org/src/RURBAN/illguts-0.49/index.html)
+* Make [metadata available as RDF]
