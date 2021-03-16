@@ -108,6 +108,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
  * [Reverse dependency count](https://github.com/CPAN-API/metacpan-web/issues/1496)
  * Provide OS and package information if the distribution is packaged ([Linux](/CPAN-API/cpan-api/issues/154), [Debian](/CPAN-API/metacpan-web/issues/919), [ActiveState](/CPAN-API/metacpan-web/issues/391), RedHat, etc).
  * The MD5 (or option to see it) for each distribution should be displayed, ideally close to the download link.
+ * When a new distribution is seen in the CPAN Index for the first time, set its river data to zero dependencies.
  
 ## Misc
 
