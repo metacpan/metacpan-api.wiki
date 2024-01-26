@@ -19,3 +19,4 @@ IRC perlbot | [simcop2387](https://github.com/simcop2387) | An IRC bot that hand
 Blead-perl CPAN-testing | PAUSE id DCANTRELL | Gets a list of everything in river stages 4 and 5, then queries all of them for their download URL, roughly once a week
 [Renovate](https://github.com/renovatebot/renovate) | [GitHub Issues](https://github.com/renovatebot/renovate/issues) | Automated dependency updates. Multi-platform and multi-language.
 Software Heritage | https://www.softwareheritage.org/contact | User-Agent: `Software Heritage cpan lister VERSION`
+[Checkmarx](https://checkmarx.com/) | [Checkmarx](https://github.com/Checkmarx) | Software Composition Analysis (SCA) 
