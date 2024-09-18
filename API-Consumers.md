@@ -110,7 +110,7 @@ The general search autocomplete endpoint is also used directly by browsers from 
 4. Mojolicious Matrix Plugin (mojo.perl-services.de)/0.03
 
 ## CPANDash
-1. App name: CPANDash
+1. App name: ArkDark
 2. App URL: https://github.com/skarfacegc/CPANDash
 3. Contact: https://github.com/skarfacegc/
 4. UserAgent: CPANDash (assuming I setup correctly)
