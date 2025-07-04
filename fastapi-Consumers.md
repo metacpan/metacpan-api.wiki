@@ -17,7 +17,6 @@ matrix.cpantesters.org | PAUSE id SREZIC | - |
 [Kritika](https://kritika.io/)|[vti](https://github.com/vti)| KritikaIO | Perl code review and CPAN dependencies security issues tracking
 [metacpan_api](https://crates.io/crates/metacpan_api) | [Cogitri](https://github.com/Cogitri) | - | A rust library used to access the metacpan.org API. Mainly used by [tmplgen](https://crates.io/crates/tmplgen)
 IRC perlbot | [simcop2387](https://github.com/simcop2387) | Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/537.36 (KHTML, like Gecko, really Perlbot) Chrome/45.0.2454.85 Safari/537.36 | An IRC bot that handles a lot of perl related tasks in perl irc channels
-Blead-perl CPAN-testing | PAUSE id DCANTRELL | - | Gets a list of everything in river stages 4 and 5, then queries all of them for their download URL, roughly once a week
 [Renovate](https://github.com/renovatebot/renovate) | [GitHub Issues](https://github.com/renovatebot/renovate/issues) | - | Automated dependency updates. Multi-platform and multi-language.
 Software Heritage | https://www.softwareheritage.org/contact | Software Heritage cpan lister VERSION | 
 [Checkmarx](https://checkmarx.com/) | [Checkmarx](https://github.com/Checkmarx) | - | Software Composition Analysis (SCA) 
