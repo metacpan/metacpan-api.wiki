@@ -5,6 +5,7 @@ you should something need to be announced
 
 Name | Contact Info | UserAgent | Notes 
 ---- | ------------ | --------- | -----
+Alexander Karelas | PAUSE id KARJALA | "perlmodules.net 0.1" (without the quotes) | https://perlmodules.net
 David Cantrell | PAUSE id DCANTRELL | DCANTRELL-* | same prefix, different suffix for different scripts so you can tell me which one is misbehaving
 MacPorts | https://www.macports.org/contact.php | - | check for updates in perl5 PortGroup
 matrix.cpantesters.org | PAUSE id SREZIC | - | 
