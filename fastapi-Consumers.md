@@ -25,3 +25,4 @@ Software Heritage | https://www.softwareheritage.org/contact | Software Heritage
 [ActiveState](https://activestate.com/) | [AS Infrastructure](mailto:ti@activestate.com) | - | A CPAN mirror used for secure supply chain analysis
 [CPAN Dashboard](https://cpandashboard.com/) | [davorg](https://github.com/davorg) | MetaCPAN::Client/$VERSION | Dashboard for CPAN authors
 [CPAN Dependencies Graph](https://cpandeps.grinnz.com/) | [DBOOK](https://metacpan.org/author/DBOOK) | MetaCPAN::Client/$VERSION | CPAN distribution dependency graphs
+[METACPAN weekly report](https://niceperl.blogspot.com/) | [NICEPERL](https://metacpan.org/author/NICEPERL) | MetaCPAN::Client/$VERSION | Great CPAN modules released last week
