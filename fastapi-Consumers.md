@@ -27,3 +27,4 @@ Software Heritage | https://www.softwareheritage.org/contact | Software Heritage
 [CPAN Dependencies Graph](https://cpandeps.grinnz.com/) | [DBOOK](https://metacpan.org/author/DBOOK) | MetaCPAN::Client/$VERSION | CPAN distribution dependency graphs
 [METACPAN weekly report](https://niceperl.blogspot.com/) | [NICEPERL](https://metacpan.org/author/NICEPERL) | MetaCPAN::Client/$VERSION | Great CPAN modules released last week
 [CPANscan](https://cpanscan.com/) | admin@cpanscan.com | cpanscan.com | https://cpanscan.com/
+brian d foy | PAUSE id BRIANDFOY | | | 
