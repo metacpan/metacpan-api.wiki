@@ -28,3 +28,4 @@ Software Heritage | https://www.softwareheritage.org/contact | Software Heritage
 [METACPAN weekly report](https://niceperl.blogspot.com/) | [NICEPERL](https://metacpan.org/author/NICEPERL) | MetaCPAN::Client/$VERSION | Great CPAN modules released last week
 [CPANscan](https://cpanscan.com/) | admin@cpanscan.com | cpanscan.com | https://cpanscan.com/
 brian d foy | PAUSE id BRIANDFOY | | | 
+Xavier (yadd) Guimard | PAUSE id GUIMARD | Debian uscan $VERSION | Debian tool used to import archives
