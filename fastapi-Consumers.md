@@ -16,7 +16,7 @@ Checkmarx | Checkmarx | - | Software Composition Analysis (SCA)
 coderbits | Scott Smith | curl/7.21.1 (i686-pc-mingw32) libcurl/7.21.1 OpenSSL/0.9.8r zlib/1.2.3 |  
 cpm | skaji | App::cpm/$VERSION |  
 cpanminus | Tatsuhiko Miyagawa | cpanminus/$VERSION |  
-cpans | Brock Wilcox | LWP | command-line cpan search
+[cpans]( https://metacpan.org/module/App::metacpansearch) | Brock Wilcox [awwaiid@thelackthereof.org](mailto:awwaiid@thelackthereof.org) - http://thelackthereof.org/ | LWP | command-line cpan search
 CpanBot | bence98 | CpanBot/1.0 python-requests/<pyreq.ver.num> | A convenience wrapper around CPANPlus and an automated bot putting MetaCPAN packages onto the Arch User Repository
 CPAN Dashboard | davorg | MetaCPAN::Client/$VERSION | Dashboard for CPAN authors
 CPAN Dependencies Graph | DBOOK | MetaCPAN::Client/$VERSION | CPAN distribution dependency graphs
@@ -32,10 +32,10 @@ DuckDuckGo MetaCPAN Instant Answer | DuckDuckGo | User's browser | Source, https
 IRC perlbot | simcop2387 | Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/537.36 (KHTML, like Gecko, really Perlbot) Chrome/45.0.2454.85 Safari/537.36 | An IRC bot that handles a lot of perl related tasks in perl irc channels
 Kritika | vti | KritikaIO | Perl code review and CPAN dependencies security issues tracking
 MacPorts | https://www.macports.org/contact.php | - | check for updates in perl5 PortGroup
-Map of CPAN | Grant McLean | User's browser (via JSONP) + URL param application=cpan-map | [Source](https://github.com/grantm/cpan-map)
+[Map of CPAN]( http://mapofcpan.org/) | Grant McLean | User's browser (via JSONP) + URL param application=cpan-map | [Source](https://github.com/grantm/cpan-map)
 matrix.cpantesters.org | PAUSE id SREZIC | - |  
 metacpan_api | Cogitri | - | A rust library used to access the metacpan.org API. Mainly used by tmplgen
-MetaCPAN Notify | Pavel Shaydo | MetaCPAN Notify/$VERSION | starting from version 0.05, before it was libwww-perl
+[MetaCPAN Notify](https://metacpan.org/release/App-MetaCPAN-Gtk2-Notify) | [Pavel Shaydo](https://metacpan.org/author/ZWON) | MetaCPAN Notify/$VERSION | starting from version 0.05, before it was libwww-perl
 METACPAN weekly report | NICEPERL | MetaCPAN::Client/$VERSION | Great CPAN modules released last week
 Mojolicious Plugin Matrix | Renee Baecker | Mojolicious Matrix Plugin (mojo.perl-services.de)/0.03 |  
 PAUSE::Permissions::MetaCPAN | skaji | PAUSE-Permissions-MetaCPAN/VERSION |  
