@@ -32,7 +32,7 @@ DuckDuckGo MetaCPAN Instant Answer | DuckDuckGo | User's browser | Source, https
 IRC perlbot | simcop2387 | Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/537.36 (KHTML, like Gecko, really Perlbot) Chrome/45.0.2454.85 Safari/537.36 | An IRC bot that handles a lot of perl related tasks in perl irc channels
 Kritika | vti | KritikaIO | Perl code review and CPAN dependencies security issues tracking
 MacPorts | https://www.macports.org/contact.php | - | check for updates in perl5 PortGroup
-Map of CPAN | Grant McLean | User's browser (via JSONP) + URL param application=cpan-map | Source
+Map of CPAN | Grant McLean | User's browser (via JSONP) + URL param application=cpan-map | [Source](https://github.com/grantm/cpan-map)
 matrix.cpantesters.org | PAUSE id SREZIC | - |  
 metacpan_api | Cogitri | - | A rust library used to access the metacpan.org API. Mainly used by tmplgen
 MetaCPAN Notify | Pavel Shaydo | MetaCPAN Notify/$VERSION | starting from version 0.05, before it was libwww-perl
