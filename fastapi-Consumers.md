@@ -22,7 +22,7 @@ CPAN Dashboard | davorg | MetaCPAN::Client/$VERSION | Dashboard for CPAN authors
 CPAN Dependencies Graph | DBOOK | MetaCPAN::Client/$VERSION | CPAN distribution dependency graphs
 CPANDash | skarfacegc | CPANDash | ArkDark (assuming I setup correctly)
 CPAN Once a Week, Every Week | Christopher J. Madsen | onceaweek/1 HTTP-Tiny/$VERSION |  
-CPAN Releases | David Dillard | Unknown | Yahoo Pipe: http://pipes.yahoo.com/pipes/pipe.info?_id=485219981268f28db3a1511503b11ceb
+CPAN Releases | David Dillard (david underscore dillard at symantec dot com) | Unknown | Yahoo Pipe: http://pipes.yahoo.com/pipes/pipe.info?_id=485219981268f28db3a1511503b11ceb
 CPAN::Perl::Releases::MetaCPAN | skaji | CPAN::Perl::Releases::MetaCPAN/VERSION |  
 CPANscan | admin@cpanscan.com | cpanscan.com | https://cpanscan.com/
 CPAN Testers Matrix | Slaven Rezić | LWP | http://matrix.cpantesters.org
