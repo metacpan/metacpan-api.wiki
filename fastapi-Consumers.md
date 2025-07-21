@@ -99,3 +99,5 @@ PerlModules.net | [[webmaster](mailto:webmaster@perlmodules.net)](mailto:webmast
 Software Heritage | https://www.softwareheritage.org/contact | Software Heritage cpan lister VERSION | 
 [[Versioneye](https://www.versioneye.com/)](https://www.versioneye.com/)|[[Robert Reiz](https://github.com/reiz)](https://github.com/reiz)| - | we keep eye on licence, dependency and security details
 Xavier (yadd) Guimard | PAUSE id GUIMARD | Debian uscan $VERSION | Debian tool used to import archives
+
+Some information was merged in from https://github.com/metacpan/metacpan-api/wiki/API-Consumers/ae9d26b016653a263d4a1bfcd5cb94309c7dc093
