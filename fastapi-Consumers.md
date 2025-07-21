@@ -27,7 +27,7 @@ CPAN::Perl::Releases::MetaCPAN | skaji | CPAN::Perl::Releases::MetaCPAN/VERSION 
 CPANscan | admin@cpanscan.com | cpanscan.com | https://cpanscan.com/
 CPAN Testers Matrix | Slaven Rezić | LWP | http://matrix.cpantesters.org
 David Cantrell | PAUSE id DCANTRELL | DCANTRELL-* | same prefix, different suffix for different scripts so you can tell me which one is misbehaving
-Dist::Zilla::Role::MetaCPANInterfacer | Brendan Byrd | Complex UA string | $self->mcpan
+Dist::Zilla::Role::MetaCPANInterfacer | Brendan Byrd | `Mozilla/5.0 ($o; $os) ".blessed($self)."/$v ".$ua->_agent` | $self->mcpan
 DuckDuckGo MetaCPAN Instant Answer | DuckDuckGo | User's browser | Source, https://duckduckgo.com/?q=cpan+catalyst
 IRC perlbot | simcop2387 | Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/537.36 (KHTML, like Gecko, really Perlbot) Chrome/45.0.2454.85 Safari/537.36 | An IRC bot that handles a lot of perl related tasks in perl irc channels
 Kritika | vti | KritikaIO | Perl code review and CPAN dependencies security issues tracking
