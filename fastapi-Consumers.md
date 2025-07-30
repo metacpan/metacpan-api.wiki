@@ -113,7 +113,7 @@ Allowing your app to have a unique username helps us to better identify incoming
 
 - **App name:** CPAN Dashboard
 - **Contact:** davorg
-- **UserAgent:** MetaCPAN::Client/$VERSION
+- **UserAgent:** CPAN Dashboard/$VERSION
 - **Notes:** Dashboard for CPAN authors
 
 ---
