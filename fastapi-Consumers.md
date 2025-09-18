@@ -296,6 +296,13 @@ Allowing your app to have a unique username helps us to better identify incoming
 
 ---
 
+- **App name:** PurlDB
+- **App URL:** https://github.com/aboutcode-org/purldb
+- **Contact:** https://github.com/aboutcode-org/purldb
+- **Notes:** Collects Package metadata
+
+---
+
 - **App name:** Renovate
 - **Contact:** GitHub Issues
 - **UserAgent:** -
