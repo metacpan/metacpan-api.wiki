@@ -85,7 +85,7 @@ Allowing your app to have a unique username helps us to better identify incoming
 
 - **App name:** CPANSec Purl Maker
 - **App URL:** https://security.metacpan.org/
-- **Contact:** jjatria - jjatria@gmail.com (or people from CPANSec)
+- **Contact:** jjatria - jjatria@gmail.com (or other people from CPANSec)
 - **UserAgent:** CPAN Sec pURL Maker
 
 ---
