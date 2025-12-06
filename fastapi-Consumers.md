@@ -324,6 +324,13 @@ Allowing your app to have a unique username helps us to better identify incoming
 
 ---
 
+- **App name:** rmtools
+- **App URL:** https://github.com/dfandrich/rmtools
+- **Contact:** https://github.com/dfandrich
+- **UserAgent:** rmtools/$VERSION
+
+---
+
 - **App name:** rt.cpan.org
 - **App URL:** https://rt.cpan.org
 - **Contact:** rt-cpan-admin - rt-cpan-admin@bestpractical.com
