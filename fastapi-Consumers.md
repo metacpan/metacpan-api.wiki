@@ -111,6 +111,14 @@ Allowing your app to have a unique username helps us to better identify incoming
 
 ---
 
+- **App name:** cpan2arch
+- **App URL:** https://metacpan.org/pod/cpan2arch
+- **Contact:** ryoskzypu
+- **UserAgent:** App::cpan2arch/$VERSION
+- **Notes:** generate PKGBUILD from CPAN metadata
+
+---
+
 - **App name:** CpanBot
 - **Contact:** bence98
 - **UserAgent:** CpanBot/1.0 python-requests/<pyreq.ver.num>
