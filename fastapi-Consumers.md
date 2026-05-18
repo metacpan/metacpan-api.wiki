@@ -368,6 +368,7 @@ Allowing your app to have a unique username helps us to better identify incoming
 ---
 
 - **App name:** CPAN Pocket
+- **App URL:** https://github.com/itcharlie/CPANPocket
 - **Contact:** https://github.com/itcharlie
 - **UserAgent:** CPANPocket
 - **Notes:** Mobile app to retrieve and read PODs
