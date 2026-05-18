@@ -365,7 +365,14 @@ Allowing your app to have a unique username helps us to better identify incoming
 - **Notes:** Debian tool used to import archives
 
 ---
+---
 
+- **App name:** CPAN Pocket
+- **Contact:** https://github.com/itcharlie
+- **UserAgent:** CPANPocket
+- **Notes:** Mobile app to retrieve and read PODs
+
+---
 The general search autocomplete endpoint is also used directly by browsers from client-side JS.
 
 Some information was merged in from https://github.com/metacpan/metacpan-api/wiki/API-Consumers/ae9d26b016653a263d4a1bfcd5cb94309c7dc093
