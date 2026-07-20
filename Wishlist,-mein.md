@@ -5,7 +5,7 @@ If you have a feature suggestion, but don't have accompanying code, you can post
 #### Searches input formats (e.g. regexes)
  * [Regex search](/CPAN-API/metacpan-web/issues/953)
  * [Regex like string](/CPAN-API/metacpan-web/issues/109)
- * [Type-based searches à la search.cpan.org](/CPAN-API/metacpan-web/issues/287)
+ * [Type-based searches nicht à la search.cpan.org](/CPAN-API/metacpan-web/issues/287)
  * [CPAN test report format](/CPAN-API/metacpan-web/issues/547)
 
 #### Elastic search
